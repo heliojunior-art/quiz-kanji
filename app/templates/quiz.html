@@ -34,7 +34,7 @@
         </div>
 
         <div class="text-center my-4 select-none">
-            <span style="font-size: 90px; font-weight: bold; font-family: 'Yu Mincho', 'MS Mincho', serif; line-height: 1;" class="text-dark d-block">
+            <span style="font-size: 90px; font-weight: bold; font-family: 'Hiragino Mincho ProN', 'Noto Serif JP', 'Yu Mincho', 'MS Mincho', serif; line-height: 1;" class="text-dark d-block">
                 {{ kanji.kanji }}
             </span>
         </div>
@@ -106,12 +106,12 @@
 
     if (btnPararQuiz) {
         btnPararQuiz.addEventListener('click', (event) => {
-            event.preventDefault(); // Interrompe o link para o JavaScript assumir
+            event.preventDefault();
             
             const desejaSair = confirm('Se você sair, o progresso do seu quiz atual será perdido. Tem certeza?');
             if (desejaSair) {
-                permitirNavegacao = true; // Desativa todas as travas do navegador de uma vez
-                window.location.href = btnPararQuiz.getAttribute('href'); // Redireciona diretamente
+                permitirNavegacao = true;
+                window.location.href = btnPararQuiz.getAttribute('href');
             }
         });
     }
@@ -212,7 +212,6 @@
         }
     });
 
-    // Trava 2: Captura o fechamento abrupto ou cliques rápidos no botão voltar do Chrome
     window.addEventListener('beforeunload', (event) => {
         if (permitirNavegacao) return;
         

@@ -1,6 +1,6 @@
 body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    background-color: #6fa9e4;
+    background-color: #f8fafc;
     color: #334155;
     text-align: center;
 }
@@ -8,7 +8,7 @@ body {
 .kanji {
     font-size: 6rem;
     font-weight: 900;
-    font-family: "Noto Serif JP", "Yu Mincho", "MS Mincho", "Hiragino Mincho ProN", serif;
+    font-family: "Hiragino Mincho ProN", "Noto Serif JP", "Yu Mincho", "MS Mincho", serif;
     line-height: 1.1;
     display: inline-block;
 }
