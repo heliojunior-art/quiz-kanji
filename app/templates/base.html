@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kanji Quiz</title>
 
+    {% load static %}
+    <link rel="shortcut icon" href="{% static 'favicon.ico' %}" />
+
     <!-- Bootstrap CSS v5.3.0 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 
@@ -16,8 +19,9 @@
         .card {
             border-radius: 20px;
         }
-        .font-japanese {
-            font-family: "Yu Mincho", "MS Mincho", "Hiragino Mincho ProN", serif;
+        .kanji, .font-japanese {
+            font-family: "Noto Serif JP", "Yu Mincho", "MS Mincho", "Hiragino Mincho ProN", serif !important;
+            font-weight: 900;
         }
         
         .fade-slide {
