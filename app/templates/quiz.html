@@ -119,12 +119,11 @@
     function abrirDicaCustomizada() {
         const dicaDoBanco = "{{ kanji.dica|escapejs }}";
         const leitura = "{{ kanji.leitura|escapejs }}";
-        const significado = "{{ kanji.significado|escapejs }}";
 
         if (dicaDoBanco && dicaDoBanco !== "None" && dicaDoBanco.trim() !== "") {
             textoDicaCustom.textContent = dicaDoBanco;
         } else {
-            textoDicaCustom.innerHTML = `<strong>Leitura:</strong> ${leitura}<br><br><strong>Significado:</strong> ${significado}`;
+            textoDicaCustom.innerHTML = `<strong>Leitura:</strong> ${leitura}`;
         }
 
         modalDicaCustom.style.display = 'flex';
