@@ -37,3 +37,8 @@ pip-log.txt
 # --- Coverage ---
 .coverage
 htmlcov/
+
+# Ambientes virtuais e chaves
+.env
+venv/
+*.sqlite3
