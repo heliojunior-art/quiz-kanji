@@ -792,7 +792,7 @@
     "alternativa1": "Entrar",
     "alternativa2": "Subir",
     "alternativa3": "Descer",
-    "dica": "É o oposto de entrar"
+    "dica": "É o oposto de entrar."
   },
   {
     "id": 54,
@@ -1390,7 +1390,7 @@
     "exemplo_pt": "Quero um smartphone novo.",
     "correta": "Novo",
     "alternativa1": "Velho",
-    "alternativa2": "Antigo",
+    "alternativa2": "Danificado",
     "alternativa3": "Usado",
     "dica": "Um produto recém-lançado pode ser isso."
   },
@@ -1459,7 +1459,7 @@
     "kanji": "足",
     "nivel": "N5",
     "leitura": "そく (soku) / あし, た(す) (ashi, ta(su))",
-    "significado": "Pé, Perna",
+    "significado": "Pé, Perna, Suficiente",
     "exemplo_jp": "今日はたくさん足を動かした。",
     "exemplo_romaji": "Kyō wa takusan ashi o ugokashita.",
     "exemplo_pt": "Hoje usei muito as pernas.",
@@ -1482,7 +1482,7 @@
     "alternativa1": "Olho",
     "alternativa2": "Nariz",
     "alternativa3": "Boca",
-    "dica": "Quando escutar a música você usa isso"
+    "dica": "Quando escutar a música você usa isso."
   },
   {
     "id": 100,
@@ -2044,14 +2044,14 @@
     "kanji": "田",
     "nivel": "N4",
     "leitura": "でん (den) / た (ta)",
-    "significado": "Campo de arroz",
+    "significado": "Arrozal",
     "exemplo_jp": "田んぼできれいな水が見えます。",
     "exemplo_romaji": "Tanbo de kireina mizu ga miemasu.",
-    "exemplo_pt": "Consigo ver água limpa no campo de arroz.",
-    "correta": "Campo de arroz",
-    "alternativa1": "Campo de trigo",
-    "alternativa2": "Campo de milho",
-    "alternativa3": "Campo de peixe",
+    "exemplo_pt": "Consigo ver água limpa no arrozal.",
+    "correta": "Arrozal",
+    "alternativa1": "Trigal",
+    "alternativa2": "Milharal",
+    "alternativa3": "Pomar",
     "dica": "É onde se planta arroz."
   },
   {
@@ -2125,8 +2125,8 @@
     "exemplo_pt": "Esta caneta tem a linha grossa.",
     "correta": "Grosso",
     "alternativa1": "Fino",
-    "alternativa2": "Magro",
-    "alternativa3": "Estreito",
+    "alternativa2": "Curto",
+    "alternativa3": "Leve",
     "dica": "É quando algo é maior do que o normal."
   },
   {
@@ -2374,7 +2374,7 @@
     "kanji": "仕",
     "nivel": "N4",
     "leitura": "し (shi) / つか(える) (tsuka(eru))",
-    "significado": "Servir, trabalhar",
+    "significado": "Servir, Trabalhar",
     "exemplo_jp": "父は毎日遅くまで仕事をしています。",
     "exemplo_romaji": "Chichi wa mainichi osoku made shigoto o shiteimasu.",
     "exemplo_pt": "Meu pai trabalha até tarde todos os dias.",
@@ -2419,7 +2419,7 @@
     "kanji": "文",
     "nivel": "N4",
     "leitura": "ぶん (bun) / ふみ (fumi)",
-    "significado": "Frase, texto",
+    "significado": "Frase, Texto",
     "exemplo_jp": "先生が黒板に短い文を書きました。",
     "exemplo_romaji": "Sensei ga kokuban ni mijikai bun o kakimashita.",
     "exemplo_pt": "O professor escreveu uma frase curta no quadro.",
@@ -2517,14 +2517,14 @@
     "alternativa1": "Privado",
     "alternativa2": "Aberto",
     "alternativa3": "Comum",
-    "dica": "Aberto para todo mundo usar."
+    "dica": "Pertence a todos, sem ser de uma pessoa só."
   },
   {
     "id": 169,
     "kanji": "台",
     "nivel": "N4",
     "leitura": "だい (dai)",
-    "significado": "Base, máquina",
+    "significado": "Base, Máquina",
     "exemplo_jp": "花瓶を丈夫な台の上に置きました。",
     "exemplo_romaji": "Kabin o jōbu na dai no ue ni okimashita.",
     "exemplo_pt": "Coloquei o vaso em cima de uma base resistente.",
@@ -2547,7 +2547,7 @@
     "alternativa1": "Manhã",
     "alternativa2": "Noite",
     "alternativa3": "Madrugada",
-    "dica": "Parece uma lua meio escondida aparecendo no céu, no início do entardecer."
+    "dica": "Parece uma lua meio escondida aparecendo no céu, no início da noite, quando o sol se põe."
   },
   {
     "id": 171,
@@ -2689,7 +2689,7 @@
     "kanji": "工",
     "nivel": "N4",
     "leitura": "こう (kō)",
-    "significado": "Trabalho, construção",
+    "significado": "Trabalho, Construção",
     "exemplo_jp": "駅の近くで大きな工事が行われています。",
     "exemplo_romaji": "Eki no chikaku de ōkina kōji ga okonawareteimasu.",
     "exemplo_pt": "Uma grande obra de construção está acontecendo perto da estação.",
@@ -3004,7 +3004,7 @@
     "kanji": "図",
     "nivel": "N4",
     "leitura": "ず (zu)",
-    "significado": "Diagrama",
+    "significado": "Diagrama, Mapa, Plano",
     "exemplo_jp": "先生はグラフや図を使って説明しました。",
     "exemplo_romaji": "Sensei wa gurafu ya zu o tsukatte setsumei shimashita.",
     "exemplo_pt": "O professor explicou usando gráficos e diagramas.",
@@ -3529,7 +3529,7 @@
     "kanji": "茶",
     "nivel": "N4",
     "leitura": "ちゃ (cha)",
-    "significado": "Marrom, chá",
+    "significado": "Marrom, Chá",
     "exemplo_jp": "姉は茶色い髪をしています。",
     "exemplo_romaji": "Ane wa chairoi kami o shiteimasu.",
     "exemplo_pt": "Minha irmã mais velha tem cabelo marrom.",
@@ -3747,7 +3747,7 @@
     "alternativa1": "Japonês",
     "alternativa2": "Coreano",
     "alternativa3": "Inglês",
-    "dica": "É o que dá nome à escrita tradicional chinesa, usada também no Japão."
+    "dica": "É o que dá nome ao tipo de caractere vindo de um país vizinho, usado também no Japão."
   },
   {
     "id": 251,
@@ -4084,7 +4084,7 @@
     "kanji": "運",
     "nivel": "N4",
     "leitura": "うん (un) / はこ(ぶ) (hako(bu))",
-    "significado": "Transportar, sorte",
+    "significado": "Transportar, Sorte",
     "exemplo_jp": "宝くじが当たるなんて、運がいいですね。",
     "exemplo_romaji": "Takarakuji ga ataru nante, un ga ii desu ne.",
     "exemplo_pt": "Que sorte, ganhar na loteria!",
@@ -4099,7 +4099,7 @@
     "kanji": "部",
     "nivel": "N4",
     "leitura": "ぶ (bu)",
-    "significado": "Departamento",
+    "significado": "Departamento, Parte",
     "exemplo_jp": "彼は営業部で働いています。",
     "exemplo_romaji": "Kare wa eigyō-bu de hataraiteimasu.",
     "exemplo_pt": "Ele trabalha no departamento de vendas.",
@@ -4144,7 +4144,7 @@
     "kanji": "度",
     "nivel": "N4",
     "leitura": "ど (do)",
-    "significado": "Grau, vez",
+    "significado": "Grau, Vez",
     "exemplo_jp": "この映画は今度で三度目です。",
     "exemplo_romaji": "Kono eiga wa kondo de sando-me desu.",
     "exemplo_pt": "Esta é a terceira vez que vejo este filme.",
@@ -4219,11 +4219,11 @@
     "kanji": "館",
     "nivel": "N4",
     "leitura": "かん (kan)",
-    "significado": "Prédio público",
+    "significado": "Pavilhão",
     "exemplo_jp": "休みの日は図書館で本を読みます。",
     "exemplo_romaji": "Yasumi no hi wa toshokan de hon o yomimasu.",
     "exemplo_pt": "Nos dias de folga, leio livros na biblioteca.",
-    "correta": "Prédio público",
+    "correta": "Pavilhão",
     "alternativa1": "Casa",
     "alternativa2": "Loja",
     "alternativa3": "Empresa",
@@ -4489,7 +4489,7 @@
     "kanji": "申",
     "nivel": "N3",
     "leitura": "しん (shin) / もう(す) (mō(su))",
-    "significado": "Dizer, solicitar",
+    "significado": "Dizer, Solicitar",
     "exemplo_jp": "履歴書に自分の名前を申しました。",
     "exemplo_romaji": "Rirekisho ni jibun no namae o mōshimashita.",
     "exemplo_pt": "Registrei meu nome no currículo.",
@@ -4519,7 +4519,7 @@
     "kanji": "折",
     "nivel": "N3",
     "leitura": "せつ (setsu) / お(る) (o(ru))",
-    "significado": "Quebrar, dobrar",
+    "significado": "Quebrar, Dobrar",
     "exemplo_jp": "手紙をきれいに折って封筒に入れました。",
     "exemplo_romaji": "Tegami o kirei ni otte fūtō ni iremashita.",
     "exemplo_pt": "Dobrei a carta com cuidado e coloquei no envelope.",
@@ -4579,7 +4579,7 @@
     "kanji": "当",
     "nivel": "N3",
     "leitura": "とう (tō) / あ(たる) (a(taru))",
-    "significado": "Acertar, corresponder",
+    "significado": "Acertar, Corresponder",
     "exemplo_jp": "彼の予想が見事に当たりました。",
     "exemplo_romaji": "Kare no yosō ga migoto ni atarimashita.",
     "exemplo_pt": "A previsão dele acertou perfeitamente.",
@@ -4684,7 +4684,7 @@
     "kanji": "交",
     "nivel": "N3",
     "leitura": "こう (kō) / まじ(わる) (maji(waru))",
-    "significado": "Interagir, cruzar",
+    "significado": "Interagir, Cruzar",
     "exemplo_jp": "外国の人と交わる機会が増えました。",
     "exemplo_romaji": "Gaikoku no hito to majiwaru kikai ga fuemashita.",
     "exemplo_pt": "Aumentaram as oportunidades de interagir com estrangeiros.",
@@ -5254,7 +5254,7 @@
     "kanji": "戦",
     "nivel": "N3",
     "leitura": "せん (sen) / たたか(う) (tataka(u))",
-    "significado": "Guerra, lutar",
+    "significado": "Guerra, Lutar",
     "exemplo_jp": "昔、この国では長い戦いがありました。",
     "exemplo_romaji": "Mukashi, kono kuni de wa nagai tatakai ga arimashita.",
     "exemplo_pt": "Antigamente, houve uma longa guerra neste país.",
@@ -5619,9 +5619,9 @@
     "exemplo_romaji": "Shūmatsu, niwa de niku o yaite tabemashita.",
     "exemplo_pt": "No fim de semana, assamos e comemos carne no jardim.",
     "correta": "Assar",
-    "alternativa1": "Cozinhar",
+    "alternativa1": "Lavar",
     "alternativa2": "Ferver",
-    "alternativa3": "Cru",
+    "alternativa3": "Cortar",
     "dica": "Cozinhar algo diretamente no fogo ou forno."
   },
   {
@@ -6431,7 +6431,7 @@
     "correta": "Frio",
     "alternativa1": "Quente",
     "alternativa2": "Morno",
-    "alternativa3": "Gelado",
+    "alternativa3": "Seco",
     "dica": "Sensação que você tem ao tocar um gelo."
   },
   {
@@ -7024,7 +7024,7 @@
     "kanji": "様",
     "nivel": "N3",
     "leitura": "よう (yō) / さま (sama)",
-    "significado": "Forma, senhor",
+    "significado": "Forma, Senhor",
     "exemplo_jp": "お客様、こちらへどうぞ。",
     "exemplo_romaji": "Okyakusama, kochira e dōzo.",
     "exemplo_pt": "Prezado cliente, por favor, venha por aqui.",
@@ -7405,7 +7405,7 @@
     "exemplo_pt": "O modo de usar esta máquina é simples.",
     "correta": "Simples",
     "alternativa1": "Complexo",
-    "alternativa2": "Difícil",
+    "alternativa2": "Pesado",
     "alternativa3": "Duro",
     "dica": "Fácil de entender, sem complicação."
   },
@@ -7542,7 +7542,7 @@
     "alternativa1": "Falso",
     "alternativa2": "Imaginário",
     "alternativa3": "Erro",
-    "dica": "Algo que realmente aconteceu, não é invenção."
+    "dica": "Algo que de fato aconteceu, não é invenção."
   },
   {
     "id": 504,
@@ -7886,7 +7886,7 @@
     "correta": "Normal",
     "alternativa1": "Especial",
     "alternativa2": "Raro",
-    "alternativa3": "Estranho",
+    "alternativa3": "Falso",
     "dica": "Do jeito de sempre, nada fora do comum."
   },
   {
@@ -9274,7 +9274,7 @@
     "kanji": "悩",
     "nivel": "N2",
     "leitura": "のう (nō) / なや(む) (naya(mu))",
-    "significado": "Sofrer, preocupar",
+    "significado": "Sofrer, Preocupar",
     "exemplo_jp": "進路のことでずっと悩んでいます。",
     "exemplo_romaji": "Shinro no koto de zutto nayandeimasu.",
     "exemplo_pt": "Estou preocupado com meu futuro caminho profissional há um tempo.",
@@ -9304,7 +9304,7 @@
     "kanji": "任",
     "nivel": "N2",
     "leitura": "にん (nin) / まか(せる) (maka(seru))",
-    "significado": "Confiar, encarregar",
+    "significado": "Confiar, Encarregar",
     "exemplo_jp": "新しいプロジェクトを彼に任せました。",
     "exemplo_romaji": "Atarashii purojekuto o kare ni makasemashita.",
     "exemplo_pt": "Encarreguei ele do novo projeto.",
@@ -9454,7 +9454,7 @@
     "kanji": "貯",
     "nivel": "N2",
     "leitura": "ちょ (cho) / た(める) (ta(meru))",
-    "significado": "Guardar, poupar",
+    "significado": "Guardar, Poupar",
     "exemplo_jp": "旅行のためにお金を貯めています。",
     "exemplo_romaji": "Ryokō no tame ni okane o tameteimasu.",
     "exemplo_pt": "Estou poupando dinheiro para uma viagem.",
@@ -10115,7 +10115,7 @@
     "nivel": "N2",
     "leitura": "えつ (etsu) / こ(す) (ko(su))",
     "significado": "Ultrapassar",
-    "exemplo_jp": "彼はライバルの記録を超えました。",
+    "exemplo_jp": "彼はライバルの記録を越えました。",
     "exemplo_romaji": "Kare wa raibaru no kiroku o koemashita.",
     "exemplo_pt": "Ele ultrapassou o recorde do rival.",
     "correta": "Ultrapassar",
@@ -12544,7 +12544,7 @@
     "kanji": "周",
     "nivel": "N2",
     "leitura": "しゅう (shū) / まわ(り) (mawa(ri))",
-    "significado": "Em volta, ao redor",
+    "significado": "Em volta, Ao redor",
     "exemplo_jp": "公園の周りを一周走りました。",
     "exemplo_romaji": "Kōen no mawari o isshū hashirimashita.",
     "exemplo_pt": "Corri em volta do parque uma vez.",
@@ -13024,7 +13024,7 @@
     "kanji": "精",
     "nivel": "N2",
     "leitura": "せい (sei)",
-    "significado": "Energia",
+    "significado": "Energia, Essência",
     "exemplo_jp": "試合に負けて、彼は精神的に落ち込んでいます。",
     "exemplo_romaji": "Shiai ni makete, kare wa seishinteki ni ochikondeimasu.",
     "exemplo_pt": "Depois de perder a partida, ele está abalado emocionalmente.",
@@ -13354,7 +13354,7 @@
     "kanji": "将",
     "nivel": "N2",
     "leitura": "しょう (shō)",
-    "significado": "Líder, futuro",
+    "significado": "Líder, Futuro",
     "exemplo_jp": "彼は軍の将として多くの兵を率いました。",
     "exemplo_romaji": "Kare wa gun no shō toshite ōku no hei o hikiimashita.",
     "exemplo_pt": "Ele liderou muitos soldados como general do exército.",
@@ -13368,7 +13368,7 @@
     "id": 892,
     "kanji": "委",
     "nivel": "N2",
-    "leitura": "い (i)",
+    "leitura": "い (i) / ゆだ(ねる) (yuda(neru))",
     "significado": "Delegar",
     "exemplo_jp": "このプロジェクトの管理を彼に委ねました。",
     "exemplo_romaji": "Kono purojekuto no kanri o kare ni yudanemashita.",
@@ -13459,7 +13459,7 @@
     "kanji": "詞",
     "nivel": "N2",
     "leitura": "し (shi)",
-    "significado": "Palavra, letra",
+    "significado": "Palavra, Letra",
     "exemplo_jp": "この歌の歌詞がとても美しいです。",
     "exemplo_romaji": "Kono uta no kashi ga totemo utsukushii desu.",
     "exemplo_pt": "A letra desta música é muito bonita.",
@@ -13572,7 +13572,7 @@
     "alternativa1": "Lixo",
     "alternativa2": "Objeto",
     "alternativa3": "Terra",
-    "dica": "O tesouro escondido, como ouro e joias numa ilha de piratas."
+    "dica": "Aquilo que fica escondido, como ouro e joias numa ilha de piratas."
   },
   {
     "id": 906,
@@ -13713,7 +13713,7 @@
     "id": 915,
     "kanji": "損",
     "nivel": "N2",
-    "leitura": "そん (son)",
+    "leitura": "そん (son) / そこ(なう) (soko(nau))",
     "significado": "Perda",
     "exemplo_jp": "株で少し損をしてしまいました。",
     "exemplo_romaji": "Kabu de sukoshi son o shite shimaimashita.",
@@ -13818,7 +13818,7 @@
     "id": 922,
     "kanji": "超",
     "nivel": "N2",
-    "leitura": "ちょう (chō)",
+    "leitura": "ちょう (chō) / こ(える) (ko(eru))",
     "significado": "Ultra",
     "exemplo_jp": "このアイスは超美味しいです。",
     "exemplo_romaji": "Kono aisu wa chō oishii desu.",
@@ -13893,7 +13893,7 @@
     "id": 927,
     "kanji": "率",
     "nivel": "N2",
-    "leitura": "りつ (ritsu)",
+    "leitura": "りつ (ritsu) / ひき(いる) (hiki(iru))",
     "significado": "Taxa",
     "exemplo_jp": "このテストの合格率は低いです。",
     "exemplo_romaji": "Kono tesuto no gōkakuritsu wa hikui desu.",
@@ -14007,7 +14007,7 @@
     "alternativa1": "Loja",
     "alternativa2": "Escola",
     "alternativa3": "Hospital",
-    "dica": "Um prédio onde funcionários públicos trabalham, como a delegacia."
+    "dica": "Um prédio onde funcionários públicos trabalham, incluindo os policiais."
   },
   {
     "id": 935,
@@ -14073,7 +14073,7 @@
     "id": 939,
     "kanji": "罪",
     "nivel": "N2",
-    "leitura": "ざい (zai)",
+    "leitura": "ざい (zai) / つみ (tsumi)",
     "significado": "Crime",
     "exemplo_jp": "彼はその罪を認めて謝りました。",
     "exemplo_romaji": "Kare wa sono tsumi o mitomete ayamarimashita.",
@@ -14232,14 +14232,14 @@
     "alternativa1": "Ferro",
     "alternativa2": "Ouro",
     "alternativa3": "Prata",
-    "dica": "Um metal alaranjado usado em fios elétricos."
+    "dica": "Um metal avermelhado usado em fios elétricos e moedas."
   },
   {
     "id": 950,
     "kanji": "童",
     "nivel": "N2",
     "leitura": "どう (dō)",
-    "significado": "Criança, infantil",
+    "significado": "Criança, Infantil",
     "exemplo_jp": "これは童話の本です。",
     "exemplo_romaji": "Kore wa dōwa no hon desu.",
     "exemplo_pt": "Este é um livro de contos infantis.",
@@ -14247,7 +14247,7 @@
     "alternativa1": "Adulto",
     "alternativa2": "Idoso",
     "alternativa3": "Pais",
-    "dica": "A palavra formal usada para se referir a uma criança pequena."
+    "dica": "A palavra formal usada para se referir a uma pessoa muito jovem, ainda pequena."
   },
   {
     "id": 951,
@@ -14292,7 +14292,7 @@
     "alternativa1": "Lã",
     "alternativa2": "Seda",
     "alternativa3": "Plástico",
-    "dica": "A fibra macia e branca usada para fazer roupas."
+    "dica": "Uma fibra macia e branca usada para fazer roupas."
   },
   {
     "id": 954,
@@ -14307,7 +14307,7 @@
     "alternativa1": "Centro",
     "alternativa2": "Lado",
     "alternativa3": "Interior",
-    "dica": "A linha que separa dois lugares, como dois países."
+    "dica": "Aquela linha que separa dois lugares, como dois países."
   },
   {
     "id": 955,
@@ -14328,7 +14328,7 @@
     "id": 956,
     "kanji": "基",
     "nivel": "N2",
-    "leitura": "き (ki)",
+    "leitura": "き (ki) / もと (moto)",
     "significado": "Base",
     "exemplo_jp": "これは基本的なルールです。",
     "exemplo_romaji": "Kore wa kihonteki na rūru desu.",
@@ -14337,7 +14337,7 @@
     "alternativa1": "Avançado",
     "alternativa2": "Resultado",
     "alternativa3": "Comprimento",
-    "dica": "O fundamento sobre o qual algo é construído."
+    "dica": "Um fundamento sobre o qual algo é construído."
   },
   {
     "id": 957,
@@ -14352,7 +14352,7 @@
     "alternativa1": "Lua",
     "alternativa2": "Estrela",
     "alternativa3": "Planeta",
-    "dica": "O astro que ilumina e aquece a Terra durante o dia."
+    "dica": "Aquele astro que ilumina e aquece a Terra durante o dia."
   },
   {
     "id": 958,
@@ -14382,7 +14382,7 @@
     "alternativa1": "Acordo",
     "alternativa2": "Silêncio",
     "alternativa3": "Fim",
-    "dica": "A troca de opiniões sobre um assunto, muitas vezes com argumentos."
+    "dica": "Uma troca de opiniões sobre um assunto, muitas vezes com argumentos."
   },
   {
     "id": 960,
@@ -14397,7 +14397,7 @@
     "alternativa1": "Maldição",
     "alternativa2": "Desastre",
     "alternativa3": "Azar",
-    "dica": "O benefício ou favor recebido, algo bom concedido."
+    "dica": "Um benefício ou favor recebido, algo bom concedido."
   },
   {
     "id": 961,
@@ -14412,7 +14412,7 @@
     "alternativa1": "Fraqueza",
     "alternativa2": "Lentidão",
     "alternativa3": "Calma",
-    "dica": "A energia ou ímpeto de um movimento ou situação."
+    "dica": "Aquela energia ou ímpeto de um movimento ou situação."
   },
   {
     "id": 962,
@@ -14457,7 +14457,7 @@
     "alternativa1": "Perna",
     "alternativa2": "Mão",
     "alternativa3": "Ombro",
-    "dica": "A parte do corpo que vai do ombro até a mão."
+    "dica": "Uma parte do corpo que vai do ombro até a mão."
   },
   {
     "id": 965,
@@ -14472,14 +14472,14 @@
     "alternativa1": "Meia",
     "alternativa2": "Calça",
     "alternativa3": "Camisa",
-    "dica": "O calçado usado para proteger e cobrir os pés."
+    "dica": "Aquele calçado usado para proteger e cobrir os pés."
   },
   {
     "id": 966,
     "kanji": "節",
     "nivel": "N2",
     "leitura": "せつ (setsu) / ふし (fushi)",
-    "significado": "Estação, seção",
+    "significado": "Estação, Seção",
     "exemplo_jp": "この本の第二節を読んでください。",
     "exemplo_romaji": "Kono hon no dai-ni-setsu o yonde kudasai.",
     "exemplo_pt": "Por favor, leia a segunda seção deste livro.",
@@ -14487,7 +14487,7 @@
     "alternativa1": "Regra",
     "alternativa2": "Lei",
     "alternativa3": "Desordem",
-    "dica": "A parte específica de um texto ou período, como uma estação do ano."
+    "dica": "Aquela parte específica de um texto ou período, como uma estação do ano."
   },
   {
     "id": 967,
@@ -14547,7 +14547,7 @@
     "alternativa1": "Linha",
     "alternativa2": "Ponto",
     "alternativa3": "Canto",
-    "dica": "A forma circular, como uma roda ou aliança."
+    "dica": "Uma forma circular, como uma roda ou aliança."
   },
   {
     "id": 971,
@@ -14562,7 +14562,7 @@
     "alternativa1": "Fim",
     "alternativa2": "Meio",
     "alternativa3": "Único",
-    "dica": "A pista ou ponto que dá início a algo."
+    "dica": "Aquela pista ou ponto que dá início a algo."
   },
   {
     "id": 972,
@@ -14592,7 +14592,7 @@
     "alternativa1": "Osso",
     "alternativa2": "Carne",
     "alternativa3": "Sangue",
-    "dica": "A camada externa que cobre todo o corpo."
+    "dica": "Uma camada externa que cobre todo o corpo."
   },
   {
     "id": 974,
@@ -14622,7 +14622,7 @@
     "alternativa1": "Detalhe",
     "alternativa2": "Expansão",
     "alternativa3": "Completo",
-    "dica": "A forma reduzida de uma palavra ou expressão."
+    "dica": "Aquela forma reduzida de uma palavra ou expressão."
   },
   {
     "id": 976,
@@ -14637,7 +14637,7 @@
     "alternativa1": "Sal",
     "alternativa2": "Comida",
     "alternativa3": "Prato",
-    "dica": "O alimento açucarado, como bolos e balas."
+    "dica": "Um alimento açucarado, como bolos e balas."
   },
   {
     "id": 977,
@@ -14650,7 +14650,7 @@
     "exemplo_pt": "No inverno, o ar fica seco.",
     "correta": "Seco",
     "alternativa1": "Úmido",
-    "alternativa2": "Molhado",
+    "alternativa2": "Sujo",
     "alternativa3": "Líquido",
     "dica": "Quando algo perdeu toda a umidade."
   },
@@ -14667,7 +14667,7 @@
     "alternativa1": "Misturar",
     "alternativa2": "Escolher",
     "alternativa3": "Ignorar",
-    "dica": "O ato de observar as diferenças e semelhanças entre coisas."
+    "dica": "Aquele ato de observar as diferenças e semelhanças entre coisas."
   },
   {
     "id": 979,
@@ -14742,7 +14742,7 @@
     "alternativa1": "Dever",
     "alternativa2": "Obrigação",
     "alternativa3": "Limite",
-    "dica": "O poder legal que uma pessoa tem de fazer ou exigir algo."
+    "dica": "Um poder legal que uma pessoa tem de fazer ou exigir algo."
   },
   {
     "id": 984,
@@ -14772,7 +14772,7 @@
     "alternativa1": "Destruir",
     "alternativa2": "Quebrar",
     "alternativa3": "Demolir",
-    "dica": "O ato de montar ou formar algo, como uma estrutura."
+    "dica": "Aquele ato de montar ou formar algo, como uma estrutura."
   },
   {
     "id": 986,
@@ -14795,14 +14795,14 @@
     "nivel": "N2",
     "leitura": "ご (go) / おん (on)",
     "significado": "Honorífico",
-    "exemplo_jp": "ご飯を食べましょう。",
-    "exemplo_romaji": "Gohan o tabemashou.",
-    "exemplo_pt": "Vamos comer arroz.",
+    "exemplo_jp": "御社の発展をお祈りいたします。",
+    "exemplo_romaji": "Onsha no hatten o oinori itashimasu.",
+    "exemplo_pt": "Desejo prosperidade à sua empresa (expressão formal).",
     "correta": "Honorífico",
     "alternativa1": "Comum",
     "alternativa2": "Violento",
-    "alternativa3": "Normal",
-    "dica": "O prefixo usado para demonstrar respeito na fala japonesa."
+    "alternativa3": "Grosseiro",
+    "dica": "Um prefixo usado para demonstrar respeito na fala japonesa."
   },
   {
     "id": 988,
@@ -14817,7 +14817,7 @@
     "alternativa1": "Queimar",
     "alternativa2": "Fritar",
     "alternativa3": "Estragar",
-    "dica": "O ato de preparar arroz cozinhando-o em água."
+    "dica": "Aquele ato de preparar arroz cozinhando-o em água."
   },
   {
     "id": 989,
@@ -14847,7 +14847,7 @@
     "alternativa1": "Cheio",
     "alternativa2": "Cansado",
     "alternativa3": "Molhado",
-    "dica": "A sensação de necessidade de beber água."
+    "dica": "Uma sensação de necessidade de beber água."
   },
   {
     "id": 991,
@@ -15025,7 +15025,7 @@
     "exemplo_pt": "Ele tem um comportamento estranho.",
     "correta": "Estranho",
     "alternativa1": "Normal",
-    "alternativa2": "Comum",
+    "alternativa2": "Familiar",
     "alternativa3": "Simples",
     "dica": "Algo fora do comum, que causa surpresa."
   },
@@ -15093,7 +15093,7 @@
     "id": 1007,
     "kanji": "刀",
     "nivel": "N1",
-    "leitura": "とう (tō)",
+    "leitura": "とう (tō) / かたな (katana)",
     "significado": "Espada",
     "exemplo_jp": "侍は刀を持っていました。",
     "exemplo_romaji": "Samurai wa katana o motte imashita.",
@@ -15102,7 +15102,7 @@
     "alternativa1": "Escudo",
     "alternativa2": "Lança",
     "alternativa3": "Arma",
-    "dica": "A arma antiga de lâmina longa, usada pelos samurais."
+    "dica": "Aquela arma antiga de lâmina longa, usada pelos samurais."
   },
   {
     "id": 1008,
@@ -15147,7 +15147,7 @@
     "alternativa1": "Preto",
     "alternativa2": "Verde",
     "alternativa3": "Vermelho",
-    "dica": "A cor escura entre o azul e o preto, comum em uniformes."
+    "dica": "Uma cor escura entre o azul e o preto, comum em uniformes."
   },
   {
     "id": 1011,
@@ -15162,7 +15162,7 @@
     "alternativa1": "Azul",
     "alternativa2": "Amarelo",
     "alternativa3": "Branco",
-    "dica": "A cor formada pela mistura de vermelho e azul."
+    "dica": "Aquela cor formada pela mistura de vermelho e azul."
   },
   {
     "id": 1012,
@@ -15192,7 +15192,7 @@
     "alternativa1": "Vento",
     "alternativa2": "Chuva",
     "alternativa3": "Neve",
-    "dica": "O fenômeno climático forte, com muito vento e chuva."
+    "dica": "Um fenômeno climático forte, com muito vento e chuva."
   },
   {
     "id": 1014,
@@ -15200,14 +15200,14 @@
     "nivel": "N1",
     "leitura": "また (mata)",
     "significado": "Novamente",
-    "exemplo_jp": "また明日会いましょう。",
-    "exemplo_romaji": "Mata ashita aimashou.",
-    "exemplo_pt": "Vamos nos ver novamente amanhã.",
+    "exemplo_jp": "又の機会によろしくお願いします。",
+    "exemplo_romaji": "Mata no kikai ni yoroshiku onegaishimasu.",
+    "exemplo_pt": "Até uma próxima oportunidade (expressão de despedida).",
     "correta": "Novamente",
     "alternativa1": "Nunca",
     "alternativa2": "Raramente",
     "alternativa3": "Já",
-    "dica": "A palavra que indica que algo acontece mais uma vez."
+    "dica": "Uma palavra que indica que algo acontece mais uma vez."
   },
   {
     "id": 1015,
@@ -15222,7 +15222,7 @@
     "alternativa1": "Primeiro",
     "alternativa2": "Último",
     "alternativa3": "Igual",
-    "dica": "Usado para indicar o segundo item de uma lista, como 'B' em vez de 'A'."
+    "dica": "Usado para indicar o item que vem logo depois do primeiro numa lista, como 'B' em vez de 'A'."
   },
   {
     "id": 1016,
@@ -15237,7 +15237,7 @@
     "alternativa1": "Espada",
     "alternativa2": "Arma",
     "alternativa3": "Lança",
-    "dica": "A arma curva usada para lançar flechas."
+    "dica": "Aquela arma curva usada para lançar flechas."
   },
   {
     "id": 1017,
@@ -15267,7 +15267,7 @@
     "alternativa1": "Peso",
     "alternativa2": "Volume",
     "alternativa3": "Tempo",
-    "dica": "A unidade tradicional japonesa para medir comprimento."
+    "dica": "Uma unidade tradicional japonesa para medir comprimento."
   },
   {
     "id": 1019,
@@ -15312,7 +15312,7 @@
     "alternativa1": "Arroz",
     "alternativa2": "Trigo",
     "alternativa3": "Milho",
-    "dica": "A pequena semente comestível, usada em pratos como o arroz com feijão."
+    "dica": "Uma pequena semente comestível e redonda, usada em vários pratos culinários e também na soja."
   },
   {
     "id": 1022,
@@ -15342,7 +15342,7 @@
     "alternativa1": "Vencido",
     "alternativa2": "Antigo",
     "alternativa3": "Estragado",
-    "dica": "A época do ano em que um alimento está no seu melhor momento."
+    "dica": "Uma época do ano em que um alimento está no seu melhor momento."
   },
   {
     "id": 1024,
@@ -15372,7 +15372,7 @@
     "alternativa1": "Cama",
     "alternativa2": "Mesa",
     "alternativa3": "Porta",
-    "dica": "A parte da palavra usada para se referir à banheira japonesa."
+    "dica": "Aquela parte da palavra usada para se referir à banheira japonesa."
   },
   {
     "id": 1026,
@@ -15432,7 +15432,7 @@
     "alternativa1": "Espada",
     "alternativa2": "Escudo",
     "alternativa3": "Lança",
-    "dica": "O projétil fino disparado com um arco."
+    "dica": "Aquele projétil fino disparado com um arco."
   },
   {
     "id": 1030,
@@ -15462,7 +15462,7 @@
     "alternativa1": "Rio",
     "alternativa2": "Lago",
     "alternativa3": "Mar",
-    "dica": "O buraco cavado no chão de onde se retira água."
+    "dica": "Um buraco cavado no chão de onde se retira água."
   },
   {
     "id": 1032,
@@ -15477,7 +15477,7 @@
     "alternativa1": "Prato",
     "alternativa2": "Copo",
     "alternativa3": "Panela",
-    "dica": "O prato fundo japonês, geralmente servido com arroz e cobertura."
+    "dica": "Aquele prato fundo japonês, geralmente servido com arroz e cobertura."
   },
   {
     "id": 1033,
@@ -15492,7 +15492,7 @@
     "alternativa1": "Verdade",
     "alternativa2": "Fato",
     "alternativa3": "Ordem",
-    "dica": "A palavra brincalhona dita sem seriedade, para fazer rir."
+    "dica": "Uma palavra brincalhona dita sem seriedade, para fazer rir."
   },
   {
     "id": 1034,
@@ -15522,13 +15522,13 @@
     "alternativa1": "Cabeça",
     "alternativa2": "Cotovelo",
     "alternativa3": "Osso",
-    "dica": "A parte do corpo como braço ou perna, usada para se mover."
+    "dica": "Aquela parte do corpo como braço ou perna, usada para se mover."
   },
   {
     "id": 1036,
     "kanji": "芝",
     "nivel": "N1",
-    "leitura": "し (shi)",
+    "leitura": "し (shi) / しば (shiba)",
     "significado": "Grama",
     "exemplo_jp": "庭の芝を刈りました。",
     "exemplo_romaji": "Niwa no shiba o karimashita.",
@@ -15567,7 +15567,7 @@
     "alternativa1": "Mosca",
     "alternativa2": "Abelha",
     "alternativa3": "Formiga",
-    "dica": "O pequeno inseto voador que pica e suga sangue."
+    "dica": "Um pequeno inseto voador que pica e suga sangue."
   },
   {
     "id": 1039,
@@ -15582,7 +15582,7 @@
     "alternativa1": "Arroz",
     "alternativa2": "Carne",
     "alternativa3": "Pão",
-    "dica": "O líquido de uma sopa ou fruta, muito usado em pratos japoneses."
+    "dica": "Aquele líquido de uma sopa ou fruta, muito usado em pratos japoneses."
   },
   {
     "id": 1040,
@@ -15597,7 +15597,7 @@
     "alternativa1": "Diretor",
     "alternativa2": "Escritor",
     "alternativa3": "Pintor",
-    "dica": "A pessoa que interpreta personagens em filmes ou peças."
+    "dica": "Uma pessoa que interpreta personagens em filmes ou peças."
   },
   {
     "id": 1041,
@@ -15612,7 +15612,7 @@
     "alternativa1": "Aprendiz",
     "alternativa2": "Cliente",
     "alternativa3": "Vendedor",
-    "dica": "A pessoa habilidosa que cria objetos manualmente com maestria."
+    "dica": "Aquela pessoa habilidosa que cria objetos manualmente com maestria."
   },
   {
     "id": 1042,
@@ -15642,7 +15642,7 @@
     "alternativa1": "Rei",
     "alternativa2": "Soldado",
     "alternativa3": "Servo",
-    "dica": "O título de nobreza europeu, entre o marquês e o visconde."
+    "dica": "Um título de nobreza europeu, abaixo do marquês e acima do barão."
   },
   {
     "id": 1044,
@@ -15657,7 +15657,7 @@
     "alternativa1": "Doença",
     "alternativa2": "Cura",
     "alternativa3": "Lesão",
-    "dica": "O estado de uma mulher que está esperando um bebê."
+    "dica": "Aquele estado de uma mulher que está esperando um bebê."
   },
   {
     "id": 1045,
@@ -15702,7 +15702,7 @@
     "alternativa1": "Espada",
     "alternativa2": "Escudo",
     "alternativa3": "Arco",
-    "dica": "A arma antiga com uma haste longa e ponta afiada."
+    "dica": "Uma arma antiga com uma haste longa e ponta afiada."
   },
   {
     "id": 1048,
@@ -15717,7 +15717,7 @@
     "alternativa1": "Costas",
     "alternativa2": "Cabeça",
     "alternativa3": "Perna",
-    "dica": "A parte do corpo em que nos sentamos."
+    "dica": "Aquela parte do corpo em que nos sentamos."
   },
   {
     "id": 1049,
@@ -15747,7 +15747,7 @@
     "alternativa1": "Palavra",
     "alternativa2": "Letra",
     "alternativa3": "Símbolo",
-    "dica": "O pequeno conjunto de palavras que expressa uma ideia, usado em poesias como o haiku."
+    "dica": "Um pequeno conjunto de palavras que expressa uma ideia, usado em poesias como o haiku."
   },
   {
     "id": 1051,
@@ -15762,7 +15762,7 @@
     "alternativa1": "Recompensa",
     "alternativa2": "Prêmio",
     "alternativa3": "Benefício",
-    "dica": "A punição legal aplicada a quem comete um crime."
+    "dica": "Uma punição legal aplicada a quem comete um crime."
   },
   {
     "id": 1052,
@@ -15792,7 +15792,7 @@
     "alternativa1": "Azar",
     "alternativa2": "Perigo",
     "alternativa3": "Medo",
-    "dica": "O sinal de que algo bom vai acontecer."
+    "dica": "Aquele sinal de que algo bom vai acontecer."
   },
   {
     "id": 1054,
@@ -15858,7 +15858,7 @@
     "id": 1058,
     "kanji": "帝",
     "nivel": "N1",
-    "leitura": "みかど (mikado) / てい (tei)",
+    "leitura": "てい (tei) / みかど (mikado)",
     "significado": "Imperador",
     "exemplo_jp": "昔、皇帝が国を治めていました。",
     "exemplo_romaji": "Mukashi, kōtei ga kuni o osamete imashita.",
@@ -15867,7 +15867,7 @@
     "alternativa1": "Soldado",
     "alternativa2": "Ministro",
     "alternativa3": "Servo",
-    "dica": "O governante supremo de um império."
+    "dica": "Um governante supremo de um império."
   },
   {
     "id": 1059,
@@ -15882,7 +15882,7 @@
     "alternativa1": "Trabalho",
     "alternativa2": "Aula",
     "alternativa3": "Viagem",
-    "dica": "O festival japonês de meados de agosto para homenagear os ancestrais."
+    "dica": "Uma celebração japonesa de meados de agosto para homenagear os ancestrais."
   },
   {
     "id": 1060,
@@ -15927,7 +15927,7 @@
     "alternativa1": "Garrafa",
     "alternativa2": "Caixa",
     "alternativa3": "Saco",
-    "dica": "O recipiente de metal usado para guardar bebidas ou alimentos."
+    "dica": "Um recipiente de metal usado para guardar bebidas ou alimentos."
   },
   {
     "id": 1063,
@@ -15942,7 +15942,7 @@
     "alternativa1": "Centro",
     "alternativa2": "Fundo",
     "alternativa3": "Lado",
-    "dica": "A estrutura que envolve e delimita algo, como um quadro."
+    "dica": "Aquela estrutura que envolve e delimita algo, como um quadro."
   },
   {
     "id": 1064,
@@ -15957,7 +15957,7 @@
     "alternativa1": "Sujo",
     "alternativa2": "Turvo",
     "alternativa3": "Poluído",
-    "dica": "O estado de estar completamente livre de sujeira ou impureza."
+    "dica": "Aquele estado de estar completamente livre de sujeira ou impureza."
   },
   {
     "id": 1065,
@@ -15987,7 +15987,7 @@
     "alternativa1": "Cobertor",
     "alternativa2": "Cadeira",
     "alternativa3": "Tapete",
-    "dica": "O objeto macio usado para apoiar a cabeça ao dormir."
+    "dica": "Um objeto macio usado para apoiar a cabeça ao dormir."
   },
   {
     "id": 1067,
@@ -16017,7 +16017,7 @@
     "alternativa1": "Chapéu",
     "alternativa2": "Casaco",
     "alternativa3": "Bota",
-    "dica": "O objeto usado para se proteger da chuva."
+    "dica": "Aquele objeto usado para se proteger da chuva."
   },
   {
     "id": 1069,
@@ -16047,7 +16047,7 @@
     "alternativa1": "Ponte",
     "alternativa2": "Muro",
     "alternativa3": "Porta",
-    "dica": "A estrutura baixa que delimita um terreno, geralmente feita de madeira ou plantas."
+    "dica": "Uma estrutura baixa que delimita um terreno, geralmente feita de madeira ou plantas."
   },
   {
     "id": 1071,
@@ -16062,7 +16062,7 @@
     "alternativa1": "Janela",
     "alternativa2": "Teto",
     "alternativa3": "Parede",
-    "dica": "A estrutura que se abre e fecha para dar acesso a um lugar."
+    "dica": "Aquela estrutura que se abre e fecha para dar acesso a um lugar."
   },
   {
     "id": 1072,
@@ -16122,7 +16122,7 @@
     "alternativa1": "Músculo",
     "alternativa2": "Osso",
     "alternativa3": "Pele",
-    "dica": "A substância que se acumula no corpo, parte da palavra 'gordura corporal'."
+    "dica": "Uma substância que se acumula no corpo, relacionada ao tecido adiposo."
   },
   {
     "id": 1076,
@@ -16152,7 +16152,7 @@
     "alternativa1": "Loja",
     "alternativa2": "Casa",
     "alternativa3": "Escritório",
-    "dica": "O grande construção usada para guardar mercadorias."
+    "dica": "Um grande construção usada para guardar mercadorias."
   },
   {
     "id": 1078,
@@ -16167,7 +16167,7 @@
     "alternativa1": "Ponte",
     "alternativa2": "Porta",
     "alternativa3": "Janela",
-    "dica": "A estrutura alta que cerca uma propriedade, geralmente de concreto."
+    "dica": "Aquela estrutura alta que cerca uma propriedade, geralmente de concreto."
   },
   {
     "id": 1079,
@@ -16175,9 +16175,9 @@
     "nivel": "N1",
     "leitura": "い (i)",
     "significado": "Cadeira",
-    "exemplo_jp": "椅子に座ってください。",
-    "exemplo_romaji": "Isu ni suwatte kudasai.",
-    "exemplo_pt": "Por favor, sente-se na cadeira.",
+    "exemplo_jp": "オフィスに新しい椅子を置きました。",
+    "exemplo_romaji": "Ofisu ni atarashii isu o okimashita.",
+    "exemplo_pt": "Coloquei uma cadeira nova no escritório.",
     "correta": "Cadeira",
     "alternativa1": "Mesa",
     "alternativa2": "Cama",
@@ -16197,7 +16197,7 @@
     "alternativa1": "Pedra",
     "alternativa2": "Vidro",
     "alternativa3": "Areia",
-    "dica": "A pequena esfera preciosa formada dentro de uma ostra."
+    "dica": "Uma pequena esfera preciosa formada dentro de uma ostra."
   },
   {
     "id": 1081,
@@ -16212,7 +16212,7 @@
     "alternativa1": "Chapéu",
     "alternativa2": "Toalha",
     "alternativa3": "Ventilador",
-    "dica": "O objeto que se abre em formato de meio-círculo para abanar."
+    "dica": "Aquele objeto que se abre em formato de meio-círculo para abanar."
   },
   {
     "id": 1082,
@@ -16242,7 +16242,7 @@
     "alternativa1": "Voz",
     "alternativa2": "Cheiro",
     "alternativa3": "Nome",
-    "dica": "A forma como alguém se apresenta visualmente, sua postura e figura."
+    "dica": "Aquela forma como alguém se apresenta visualmente, sua postura e figura."
   },
   {
     "id": 1084,
@@ -16250,7 +16250,7 @@
     "nivel": "N1",
     "leitura": "ただ (tada)",
     "significado": "Porém",
-    "exemplo_jp": "参加できます。ただし、予約が必要です。",
+    "exemplo_jp": "参加できます。但し、予約が必要です。",
     "exemplo_romaji": "Sanka dekimasu. Tadashi, yoyaku ga hitsuyō desu.",
     "exemplo_pt": "Você pode participar. Porém, é necessário reservar.",
     "correta": "Porém",
@@ -16302,7 +16302,7 @@
     "alternativa1": "Sujo",
     "alternativa2": "Duvidoso",
     "alternativa3": "Falso",
-    "dica": "O estado de estar limpo, sem manchas ou culpa."
+    "dica": "Um estado de estar limpo, sem manchas ou culpa."
   },
   {
     "id": 1088,
@@ -16317,22 +16317,22 @@
     "alternativa1": "Anúncio",
     "alternativa2": "Promessa",
     "alternativa3": "Opinião",
-    "dica": "O acordo formal entre duas partes, geralmente por escrito."
+    "dica": "Aquele acordo formal entre duas partes, geralmente por escrito."
   },
   {
     "id": 1089,
     "kanji": "宜",
     "nivel": "N1",
-    "leitura": "ぎ (gi) / よろ(しい) yoro(shii)",
-    "significado": "Bom, adequado",
-    "exemplo_jp": "よろしくお願いします。",
-    "exemplo_romaji": "Yoroshiku onegaishimasu.",
-    "exemplo_pt": "Por favor, cuide bem de mim (expressão de cortesia).",
+    "leitura": "ぎ (gi) / よろ(しい) (yoro(shii))",
+    "significado": "Bom, Adequado",
+    "exemplo_jp": "適宜、休憩を取ってください。",
+    "exemplo_romaji": "Tekigi, kyūkei o totte kudasai.",
+    "exemplo_pt": "Façam pausas conforme for adequado.",
     "correta": "Bom",
     "alternativa1": "Correto",
     "alternativa2": "Errado",
     "alternativa3": "Ruim",
-    "dica": "A palavra usada para dizer que algo está apropriado ou aceitável."
+    "dica": "Uma palavra usada para dizer que algo está apropriado ou aceitável."
   },
   {
     "id": 1090,
@@ -16437,7 +16437,7 @@
     "alternativa1": "Prejuízo",
     "alternativa2": "Dano",
     "alternativa3": "Perda",
-    "dica": "A vantagem ou ganho obtido com algo."
+    "dica": "Aquela vantagem ou ganho obtido com algo."
   },
   {
     "id": 1097,
@@ -16563,7 +16563,7 @@
     "id": 1105,
     "kanji": "施",
     "nivel": "N1",
-    "leitura": "せ (se) / ほどこ(す) (hodoko(su))",
+    "leitura": "し, せ (shi, se) / ほどこ(す) (hodoko(su))",
     "significado": "Aplicar",
     "exemplo_jp": "新しい政策を施行しました。",
     "exemplo_romaji": "Atarashii seisaku o shikō shimashita.",
@@ -16608,7 +16608,7 @@
     "id": 1108,
     "kanji": "寧",
     "nivel": "N1",
-    "leitura": "ねい (nei)",
+    "leitura": "ねい (nei) / むし(ろ) (mushi(ro))",
     "significado": "Calmo",
     "exemplo_jp": "丁寧に対応します。",
     "exemplo_romaji": "Teinei ni taiō shimasu.",
@@ -16617,13 +16617,13 @@
     "alternativa1": "Agitado",
     "alternativa2": "Barulhento",
     "alternativa3": "Caótico",
-    "dica": "O estado tranquilo, sem agitação, usado em combinação com outra palavra."
+    "dica": "Um estado tranquilo, sem agitação, usado em combinação com outra palavra."
   },
   {
     "id": 1109,
     "kanji": "該",
     "nivel": "N1",
-    "leitura": "がい (gai) / むし(ろ) (mushi(ro))",
+    "leitura": "がい (gai)",
     "significado": "Correspondente",
     "exemplo_jp": "この規則に該当します。",
     "exemplo_romaji": "Kono kisoku ni gaitō shimasu.",
@@ -16647,7 +16647,7 @@
     "alternativa1": "Escudo",
     "alternativa2": "Lança",
     "alternativa3": "Arco",
-    "dica": "A arma de lâmina longa e reta, usada em duelos."
+    "dica": "Uma arma de lâmina longa e reta, usada em duelos."
   },
   {
     "id": 1111,
@@ -16662,7 +16662,7 @@
     "alternativa1": "Copo",
     "alternativa2": "Caixa",
     "alternativa3": "Lata",
-    "dica": "O recipiente de vidro usado para guardar líquidos."
+    "dica": "Aquele recipiente de vidro usado para guardar líquidos."
   },
   {
     "id": 1112,
@@ -16692,7 +16692,7 @@
     "alternativa1": "Flexível",
     "alternativa2": "Calmo",
     "alternativa3": "Gentil",
-    "dica": "A pessoa que não muda de ideia facilmente."
+    "dica": "Aquela pessoa que não muda de ideia facilmente."
   },
   {
     "id": 1114,
@@ -16722,7 +16722,7 @@
     "alternativa1": "Fraqueza",
     "alternativa2": "Medo",
     "alternativa3": "Dúvida",
-    "dica": "O poder e influência que impõem respeito."
+    "dica": "Um poder e influência que impõem respeito."
   },
   {
     "id": 1116,
@@ -16760,9 +16760,9 @@
     "nivel": "N1",
     "leitura": "か(る) (ka(ru))",
     "significado": "Cortar",
-    "exemplo_jp": "庭の芝を刈りました。",
-    "exemplo_romaji": "Niwa no shiba o karimashita.",
-    "exemplo_pt": "Cortei a grama do jardim.",
+    "exemplo_jp": "毎年、髪を短く刈ります。",
+    "exemplo_romaji": "Maitoshi, kami o mijikaku karimasu.",
+    "exemplo_pt": "Todo ano, corto o cabelo bem curto.",
     "correta": "Cortar",
     "alternativa1": "Plantar",
     "alternativa2": "Regar",
@@ -16797,7 +16797,7 @@
     "alternativa1": "Dedo",
     "alternativa2": "Mão",
     "alternativa3": "Braço",
-    "dica": "A parte dura na ponta dos dedos."
+    "dica": "Uma parte dura na ponta dos dedos."
   },
   {
     "id": 1121,
@@ -16812,7 +16812,7 @@
     "alternativa1": "Coração",
     "alternativa2": "Estômago",
     "alternativa3": "Fígado",
-    "dica": "O órgão do corpo usado para respirar."
+    "dica": "Aquele órgão do corpo usado para respirar."
   },
   {
     "id": 1122,
@@ -16842,7 +16842,7 @@
     "alternativa1": "Joelho",
     "alternativa2": "Ombro",
     "alternativa3": "Pulso",
-    "dica": "A parte do corpo onde o braço se dobra."
+    "dica": "Aquela parte do corpo onde o braço se dobra."
   },
   {
     "id": 1124,
@@ -16902,7 +16902,7 @@
     "alternativa1": "Árvore",
     "alternativa2": "Flor",
     "alternativa3": "Semente",
-    "dica": "A planta jovem que ainda vai crescer, pronta para ser plantada."
+    "dica": "Uma planta jovem que ainda vai crescer, pronta para ser plantada."
   },
   {
     "id": 1128,
@@ -16938,7 +16938,7 @@
     "id": 1130,
     "kanji": "架",
     "nivel": "N1",
-    "leitura": "か (ka)",
+    "leitura": "か (ka) / か(ける) (ka(keru))",
     "significado": "Construir",
     "exemplo_jp": "川に橋を架けました。",
     "exemplo_romaji": "Kawa ni hashi o kakemashita.",
@@ -17007,7 +17007,7 @@
     "alternativa1": "Olho",
     "alternativa2": "Nariz",
     "alternativa3": "Boca",
-    "dica": "A fileira de pelos acima dos olhos."
+    "dica": "Aquela fileira de pelos acima dos olhos."
   },
   {
     "id": 1135,
@@ -17028,7 +17028,7 @@
     "id": 1136,
     "kanji": "奨",
     "nivel": "N1",
-    "leitura": "しょう (shō) すす(める) (susu(meru))",
+    "leitura": "しょう (shō) / すす(める) (susu(meru))",
     "significado": "Encorajar",
     "exemplo_jp": "留学を奨励しています。",
     "exemplo_romaji": "Ryūgaku o shōrei shite imasu.",
@@ -17067,7 +17067,7 @@
     "alternativa1": "Ataque",
     "alternativa2": "Crítica",
     "alternativa3": "Negação",
-    "dica": "O apoio dado a alguém que precisa."
+    "dica": "Um apoio dado a alguém que precisa."
   },
   {
     "id": 1139,
@@ -17082,7 +17082,7 @@
     "alternativa1": "Romance",
     "alternativa2": "Notícia",
     "alternativa3": "Manual",
-    "dica": "O texto artístico com ritmo e sentimento, como versos."
+    "dica": "Aquele texto artístico com ritmo e sentimento, como versos."
   },
   {
     "id": 1140,
@@ -17157,7 +17157,7 @@
     "alternativa1": "Vírus",
     "alternativa2": "Remédio",
     "alternativa3": "Vacina",
-    "dica": "O micro-organismo que pode causar doenças ou ser usado na fermentação."
+    "dica": "Um micro-organismo que pode causar doenças ou ser usado na fermentação."
   },
   {
     "id": 1145,
@@ -17172,7 +17172,7 @@
     "alternativa1": "Ódio",
     "alternativa2": "Raiva",
     "alternativa3": "Desprezo",
-    "dica": "O sentimento de reconhecimento por um favor recebido."
+    "dica": "Aquele sentimento de reconhecimento por um favor recebido."
   },
   {
     "id": 1146,
@@ -17202,7 +17202,7 @@
     "alternativa1": "Cereja",
     "alternativa2": "Pêssego",
     "alternativa3": "Maçã",
-    "dica": "A fruta ácida japonesa, usada para fazer conservas e licor."
+    "dica": "Uma fruta ácida japonesa, usada para fazer conservas e licor."
   },
   {
     "id": 1148,
@@ -17232,7 +17232,7 @@
     "alternativa1": "Ignorar",
     "alternativa2": "Reclamar",
     "alternativa3": "Ordenar",
-    "dica": "A parte da palavra usada para saudar alguém educadamente."
+    "dica": "Aquela parte da palavra usada para saudar alguém educadamente."
   },
   {
     "id": 1150,
@@ -17247,7 +17247,7 @@
     "alternativa1": "Silêncio",
     "alternativa2": "Discussão",
     "alternativa3": "Ordem",
-    "dica": "O sufixo que, junto de outro kanji, forma a palavra para 'saudação'."
+    "dica": "Um sufixo que, junto de outro kanji, forma a palavra para 'saudação'."
   },
   {
     "id": 1151,
@@ -17277,7 +17277,7 @@
     "alternativa1": "Mulher",
     "alternativa2": "Criança",
     "alternativa3": "Idoso",
-    "dica": "O sufixo tradicional usado em nomes masculinos japoneses."
+    "dica": "Aquele sufixo tradicional usado em nomes masculinos japoneses."
   },
   {
     "id": 1153,
@@ -17352,7 +17352,7 @@
     "alternativa1": "Pinheiro",
     "alternativa2": "Roseira",
     "alternativa3": "Palmeira",
-    "dica": "A árvore famosa no Japão, com flores rosas que desabrocham na primavera."
+    "dica": "Uma árvore famosa no Japão, com flores rosas que desabrocham na primavera."
   },
   {
     "id": 1158,
@@ -17367,7 +17367,7 @@
     "alternativa1": "Lago",
     "alternativa2": "Rio",
     "alternativa3": "Mar",
-    "dica": "A água que cai de uma grande altura."
+    "dica": "Aquela água que cai de uma grande altura."
   },
   {
     "id": 1159,
@@ -17397,7 +17397,7 @@
     "alternativa1": "Montanha",
     "alternativa2": "Praia",
     "alternativa3": "Ilha",
-    "dica": "A área de água rasa e lamacenta."
+    "dica": "Uma área de água rasa e lamacenta."
   },
   {
     "id": 1161,
@@ -17412,7 +17412,7 @@
     "alternativa1": "Campo",
     "alternativa2": "Estrada",
     "alternativa3": "Ponte",
-    "dica": "A parede rochosa íngreme, com uma queda vertical."
+    "dica": "Aquela parede rochosa íngreme, com uma queda vertical."
   },
   {
     "id": 1162,
@@ -17427,7 +17427,7 @@
     "alternativa1": "Abelha",
     "alternativa2": "Borboleta",
     "alternativa3": "Formiga",
-    "dica": "O inseto que brilha à noite."
+    "dica": "Um inseto que brilha à noite."
   },
   {
     "id": 1163,
@@ -17457,7 +17457,7 @@
     "alternativa1": "Montanha",
     "alternativa2": "Campo",
     "alternativa3": "Ilha",
-    "dica": "A passagem estreita entre montanhas ou rochas."
+    "dica": "Uma passagem estreita entre montanhas ou rochas."
   },
   {
     "id": 1165,
@@ -17487,7 +17487,7 @@
     "alternativa1": "Animal",
     "alternativa2": "Planta",
     "alternativa3": "Fungo",
-    "dica": "A parte da palavra usada para pequenos animais como besouros e formigas."
+    "dica": "Aquela parte da palavra usada para pequenos animais como besouros e formigas."
   },
   {
     "id": 1167,
@@ -17502,7 +17502,7 @@
     "alternativa1": "Dor",
     "alternativa2": "Osso",
     "alternativa3": "Pele",
-    "dica": "O batimento que se sente nas artérias, indica o ritmo do coração."
+    "dica": "Aquele batimento que se sente nas artérias, indica o ritmo do coração."
   },
   {
     "id": 1168,
@@ -17532,7 +17532,7 @@
     "alternativa1": "Ombro",
     "alternativa2": "Costas",
     "alternativa3": "Peito",
-    "dica": "A parte do corpo embaixo do braço."
+    "dica": "Uma parte do corpo embaixo do braço."
   },
   {
     "id": 1170,
@@ -17547,7 +17547,7 @@
     "alternativa1": "Perna",
     "alternativa2": "Braço",
     "alternativa3": "Pescoço",
-    "dica": "A parte central do corpo, sem contar cabeça, braços e pernas."
+    "dica": "Aquela parte central do corpo, sem contar cabeça, braços e pernas."
   },
   {
     "id": 1171,
@@ -17607,7 +17607,7 @@
     "alternativa1": "Osso",
     "alternativa2": "Pele",
     "alternativa3": "Nervo",
-    "dica": "O tecido do corpo responsável pela força e movimento."
+    "dica": "Um tecido do corpo responsável pela força e movimento."
   },
   {
     "id": 1175,
@@ -17652,7 +17652,7 @@
     "alternativa1": "Camponês",
     "alternativa2": "Mercador",
     "alternativa3": "Monge",
-    "dica": "O guerreiro japonês tradicional que servia a um senhor feudal."
+    "dica": "Aquele guerreiro japonês tradicional que servia a um senhor feudal."
   },
   {
     "id": 1178,
@@ -17682,7 +17682,7 @@
     "alternativa1": "Resultado",
     "alternativa2": "Conclusão",
     "alternativa3": "Acidente",
-    "dica": "A razão ou explicação para algo ter acontecido."
+    "dica": "Uma razão ou explicação para algo ter acontecido."
   },
   {
     "id": 1180,
@@ -17757,7 +17757,7 @@
     "alternativa1": "Principal",
     "alternativa2": "Total",
     "alternativa3": "Final",
-    "dica": "O prefixo que indica algo secundário ou de nível abaixo do principal."
+    "dica": "Um prefixo que indica algo secundário ou de nível abaixo do principal."
   },
   {
     "id": 1185,
@@ -17787,7 +17787,7 @@
     "alternativa1": "Adulto",
     "alternativa2": "Criança",
     "alternativa3": "Idoso",
-    "dica": "O bebê ainda em desenvolvimento dentro do útero."
+    "dica": "Aquele bebê ainda em desenvolvimento dentro do útero."
   },
   {
     "id": 1187,
@@ -17817,7 +17817,7 @@
     "alternativa1": "Montanha",
     "alternativa2": "Ponte",
     "alternativa3": "Estrada",
-    "dica": "A abertura vazia em uma superfície."
+    "dica": "Aquela abertura vazia em uma superfície."
   },
   {
     "id": 1189,
@@ -17847,7 +17847,7 @@
     "alternativa1": "Traição",
     "alternativa2": "Egoísmo",
     "alternativa3": "Descaso",
-    "dica": "A fidelidade e dedicação a alguém ou a algo."
+    "dica": "Uma fidelidade e dedicação a alguém ou a algo."
   },
   {
     "id": 1191,
@@ -17883,16 +17883,16 @@
     "id": 1193,
     "kanji": "如",
     "nivel": "N1",
-    "leitura": "じょ (jo)",
+    "leitura": "じょ (jo) / ごと(く) (goto(ku))",
     "significado": "Como",
-    "exemplo_jp": "彼は天才のごとく振る舞います。",
+    "exemplo_jp": "彼は天才の如く振る舞います。",
     "exemplo_romaji": "Kare wa tensai no gotoku furumaimasu.",
     "exemplo_pt": "Ele age como um gênio.",
     "correta": "Como",
     "alternativa1": "Diferente",
     "alternativa2": "Oposto",
     "alternativa3": "Contrário",
-    "dica": "A palavra usada para fazer comparações, indicando semelhança."
+    "dica": "Aquela palavra usada para fazer comparações, indicando semelhança."
   },
   {
     "id": 1194,
@@ -17907,7 +17907,7 @@
     "alternativa1": "Esvaziar",
     "alternativa2": "Perder",
     "alternativa3": "Cortar",
-    "dica": "Preencher completamente um espaço vazio."
+    "dica": "Fazer com que um espaço vazio fique completamente cheio."
   },
   {
     "id": 1195,
@@ -18042,7 +18042,7 @@
     "alternativa1": "Ponte",
     "alternativa2": "Estrada",
     "alternativa3": "Túnel",
-    "dica": "A estrutura de barras usada para delimitar ou proteger uma área."
+    "dica": "Uma estrutura de barras usada para delimitar ou proteger uma área."
   },
   {
     "id": 1204,
@@ -18057,7 +18057,7 @@
     "alternativa1": "Dia",
     "alternativa2": "Agora",
     "alternativa3": "Futuro",
-    "dica": "O longo período de tempo na história, como um século."
+    "dica": "Um longo período de tempo na história, como um século."
   },
   {
     "id": 1205,
@@ -18072,7 +18072,7 @@
     "alternativa1": "Deserto",
     "alternativa2": "Ilha",
     "alternativa3": "Campo",
-    "dica": "O lugar à beira-mar onde os navios atracam."
+    "dica": "Aquele lugar à beira-mar onde os navios atracam."
   },
   {
     "id": 1206,
@@ -18192,7 +18192,7 @@
     "alternativa1": "Futuro",
     "alternativa2": "Agora",
     "alternativa3": "Instante",
-    "dica": "O período aproximado de tempo em que algo acontece."
+    "dica": "Um período aproximado de tempo em que algo acontece."
   },
   {
     "id": 1214,
@@ -18222,7 +18222,7 @@
     "alternativa1": "Funeral",
     "alternativa2": "Reunião",
     "alternativa3": "Trabalho",
-    "dica": "O grande refeição festiva com convidados."
+    "dica": "Aquele grande refeição festiva com convidados."
   },
   {
     "id": 1216,
@@ -18237,7 +18237,7 @@
     "alternativa1": "Caos",
     "alternativa2": "Confusão",
     "alternativa3": "Desorganização",
-    "dica": "A organização correta e estável de um sistema."
+    "dica": "Aquela organização correta e estável de um sistema."
   },
   {
     "id": 1217,
@@ -18258,7 +18258,7 @@
     "id": 1218,
     "kanji": "脱",
     "nivel": "N1",
-    "leitura": "だつ (datsu) /  ぬ(ぐ) (nu(gu))",
+    "leitura": "だつ (datsu) / ぬ(ぐ) (nu(gu))",
     "significado": "Remover",
     "exemplo_jp": "靴を脱いでください。",
     "exemplo_romaji": "Kutsu o nuide kudasai.",
@@ -18312,7 +18312,7 @@
     "alternativa1": "Honestidade",
     "alternativa2": "Verdade",
     "alternativa3": "Justiça",
-    "dica": "O ato de enganar alguém para obter vantagem, geralmente dinheiro."
+    "dica": "Um ato de enganar alguém para obter vantagem, geralmente dinheiro."
   },
   {
     "id": 1222,
@@ -18372,7 +18372,7 @@
     "alternativa1": "Indivíduo",
     "alternativa2": "Multidão",
     "alternativa3": "Família",
-    "dica": "O grupo organizado de pessoas trabalhando juntas, como em uma missão."
+    "dica": "Aquele grupo organizado de pessoas trabalhando juntas, como em uma missão."
   },
   {
     "id": 1226,
@@ -18408,7 +18408,7 @@
     "id": 1228,
     "kanji": "巣",
     "nivel": "N1",
-    "leitura": "そう (sō)/ す (su)",
+    "leitura": "そう (sō) / す (su)",
     "significado": "Ninho",
     "exemplo_jp": "木の上に鳥の巣があります。",
     "exemplo_romaji": "Ki no ue ni tori no su ga arimasu.",
@@ -18447,7 +18447,7 @@
     "alternativa1": "Morte",
     "alternativa2": "Fim",
     "alternativa3": "Desgraça",
-    "dica": "A palavra usada para desejar uma vida longa e feliz."
+    "dica": "Uma palavra usada para desejar uma vida longa e feliz."
   },
   {
     "id": 1231,
@@ -18507,7 +18507,7 @@
     "alternativa1": "Chuva",
     "alternativa2": "Vento",
     "alternativa3": "Neve",
-    "dica": "O som forte que vem do céu durante uma tempestade."
+    "dica": "Um som forte que vem do céu durante uma tempestade."
   },
   {
     "id": 1235,
@@ -18537,7 +18537,7 @@
     "alternativa1": "Cotovelo",
     "alternativa2": "Ombro",
     "alternativa3": "Tornozelo",
-    "dica": "A parte do corpo onde a perna se dobra."
+    "dica": "Aquela parte do corpo onde a perna se dobra."
   },
   {
     "id": 1237,
@@ -18597,7 +18597,7 @@
     "alternativa1": "Liso",
     "alternativa2": "Suave",
     "alternativa3": "Macio",
-    "dica": "A superfície irregular, que não é lisa ao toque."
+    "dica": "Uma superfície irregular, que não é lisa ao toque."
   },
   {
     "id": 1241,
@@ -18612,7 +18612,7 @@
     "alternativa1": "Humildade",
     "alternativa2": "Respeito",
     "alternativa3": "Modéstia",
-    "dica": "O sentimento de superioridade em relação aos outros."
+    "dica": "Aquele sentimento de superioridade em relação aos outros."
   },
   {
     "id": 1242,
@@ -18627,7 +18627,7 @@
     "alternativa1": "Algodão",
     "alternativa2": "Lã",
     "alternativa3": "Nylon",
-    "dica": "O tecido fino e brilhante feito a partir do casulo do bicho-da-seda."
+    "dica": "Um tecido fino e brilhante, muito valorizado, produzido a partir de um casulo de lagarta."
   },
   {
     "id": 1243,
@@ -18642,7 +18642,7 @@
     "alternativa1": "Ocupação",
     "alternativa2": "Trabalho",
     "alternativa3": "Pressa",
-    "dica": "O tempo livre sem obrigações."
+    "dica": "Um tempo livre sem obrigações."
   },
   {
     "id": 1244,
@@ -18657,7 +18657,7 @@
     "alternativa1": "Confusão",
     "alternativa2": "Barulho",
     "alternativa3": "Pressa",
-    "dica": "A prática budista japonesa de meditação."
+    "dica": "Aquela prática budista japonesa de meditação."
   },
   {
     "id": 1245,
@@ -18672,7 +18672,7 @@
     "alternativa1": "Acaso",
     "alternativa2": "Erro",
     "alternativa3": "Improviso",
-    "dica": "O plano cuidadoso feito para alcançar um objetivo."
+    "dica": "Aquele plano cuidadoso feito para alcançar um objetivo."
   },
   {
     "id": 1246,
@@ -18702,7 +18702,7 @@
     "alternativa1": "Lugar",
     "alternativa2": "Tempo",
     "alternativa3": "Pessoa",
-    "dica": "A palavra usada para contar itens ou pontos específicos, como em uma lista."
+    "dica": "Uma palavra usada para contar itens ou pontos específicos, como em uma lista."
   },
   {
     "id": 1248,
@@ -18769,7 +18769,7 @@
     "kanji": "熟",
     "nivel": "N1",
     "leitura": "じゅく (juku)",
-    "significado": "Amaduro",
+    "significado": "Maduro",
     "exemplo_jp": "このバナナは熟しています。",
     "exemplo_romaji": "Kono banana wa juku shite imasu.",
     "exemplo_pt": "Esta banana está madura.",
@@ -18807,7 +18807,7 @@
     "alternativa1": "Flor",
     "alternativa2": "Grama",
     "alternativa3": "Folha",
-    "dica": "A planta grande e alta com tronco de madeira."
+    "dica": "Aquela planta grande e alta com tronco de madeira."
   },
   {
     "id": 1255,
@@ -18851,7 +18851,7 @@
     "correta": "Clássico",
     "alternativa1": "Raro",
     "alternativa2": "Estranho",
-    "alternativa3": "Exceção",
+    "alternativa3": "Moderno",
     "dica": "A palavra usada para algo tradicional ou formal, como uma cerimônia."
   },
   {
@@ -18882,7 +18882,7 @@
     "alternativa1": "Linha",
     "alternativa2": "Ponto",
     "alternativa3": "Círculo",
-    "dica": "A curva formada por parte de um círculo."
+    "dica": "Uma curva formada por parte de um círculo."
   },
   {
     "id": 1260,
@@ -18927,7 +18927,7 @@
     "alternativa1": "Pai",
     "alternativa2": "Avô",
     "alternativa3": "Irmão",
-    "dica": "O irmão mais novo do pai ou da mãe."
+    "dica": "Um irmão mais novo do pai ou da mãe."
   },
   {
     "id": 1263,
@@ -18942,7 +18942,7 @@
     "alternativa1": "Satisfação",
     "alternativa2": "Abundância",
     "alternativa3": "Luxo",
-    "dica": "A sensação forte de precisar comer, geralmente por falta de alimento."
+    "dica": "Aquela sensação forte de precisar comer, geralmente por falta de alimento."
   },
   {
     "id": 1264,
@@ -19017,7 +19017,7 @@
     "alternativa1": "Trágico",
     "alternativa2": "Ruim",
     "alternativa3": "Negativo",
-    "dica": "O sinal de bons acontecimentos, usado em palavras de boa sorte."
+    "dica": "Aquele sinal de bons acontecimentos, usado em palavras de boa sorte."
   },
   {
     "id": 1269,
@@ -19038,7 +19038,7 @@
     "id": 1270,
     "kanji": "甚",
     "nivel": "N1",
-    "leitura": "じん (jin) / はなは(だしい) (Hanaha(dashii))",
+    "leitura": "じん (jin) / はなは(だしい) (hanaha(dashii))",
     "significado": "Muito",
     "exemplo_jp": "甚だ残念です。",
     "exemplo_romaji": "Hanahada zannen desu.",
@@ -19107,7 +19107,7 @@
     "alternativa1": "Nariz",
     "alternativa2": "Boca",
     "alternativa3": "Ouvido",
-    "dica": "O órgão do corpo usado para enxergar."
+    "dica": "Um órgão do corpo usado para enxergar."
   },
   {
     "id": 1275,
@@ -19137,7 +19137,7 @@
     "alternativa1": "Mesa",
     "alternativa2": "Cadeira",
     "alternativa3": "Chão",
-    "dica": "A estrutura horizontal fixada na parede para guardar objetos."
+    "dica": "Uma estrutura horizontal fixada na parede para guardar objetos."
   },
   {
     "id": 1277,
@@ -19152,7 +19152,7 @@
     "alternativa1": "Arroz",
     "alternativa2": "Pão",
     "alternativa3": "Carne",
-    "dica": "A massa longa e fina usada em pratos como o ramen."
+    "dica": "Aquela massa longa e fina usada em pratos como o ramen."
   },
   {
     "id": 1278,
@@ -19197,7 +19197,7 @@
     "alternativa1": "Nascer",
     "alternativa2": "Viver",
     "alternativa3": "Crescer",
-    "dica": "A forma respeitosa de dizer que alguém morreu."
+    "dica": "Uma forma respeitosa de dizer que alguém morreu."
   },
   {
     "id": 1281,
@@ -19227,7 +19227,7 @@
     "alternativa1": "Pleno",
     "alternativa2": "Cheio",
     "alternativa3": "Satisfeito",
-    "dica": "O sentimento de falta de sentido ou substância."
+    "dica": "Aquele sentimento de falta de sentido ou substância."
   },
   {
     "id": 1283,
@@ -19242,7 +19242,7 @@
     "alternativa1": "Longe",
     "alternativa2": "Distante",
     "alternativa3": "Isolado",
-    "dica": "A pessoa ou lugar que fica ao lado do seu."
+    "dica": "Aquela pessoa ou lugar que fica ao lado do seu."
   },
   {
     "id": 1284,
@@ -19317,7 +19317,7 @@
     "alternativa1": "Sal",
     "alternativa2": "Vinagre",
     "alternativa3": "Pimenta",
-    "dica": "O líquido doce produzido pelas abelhas."
+    "dica": "Um líquido doce produzido pelas abelhas."
   },
   {
     "id": 1289,
@@ -19377,7 +19377,7 @@
     "alternativa1": "Aliado",
     "alternativa2": "Amigo",
     "alternativa3": "Parceiro",
-    "dica": "A pessoa ou grupo contra o qual você luta ou compete."
+    "dica": "Uma pessoa ou grupo contra o qual você luta ou compete."
   },
   {
     "id": 1293,
@@ -19392,7 +19392,7 @@
     "alternativa1": "Frigideira",
     "alternativa2": "Forno",
     "alternativa3": "Prato",
-    "dica": "O recipiente usado para cozinhar no fogão, como sopas e ensopados."
+    "dica": "Aquele recipiente usado para cozinhar no fogão, como sopas e ensopados."
   },
   {
     "id": 1294,
@@ -19422,7 +19422,7 @@
     "alternativa1": "Sogro",
     "alternativa2": "Pai",
     "alternativa3": "Irmão",
-    "dica": "O marido da sua filha."
+    "dica": "Um marido da sua filha."
   },
   {
     "id": 1296,
@@ -19437,7 +19437,7 @@
     "alternativa1": "Acordar",
     "alternativa2": "Trabalhar",
     "alternativa3": "Andar",
-    "dica": "A parte da palavra que significa o ato de repousar durante a noite."
+    "dica": "Aquela parte da palavra que significa o ato de repousar durante a noite."
   },
   {
     "id": 1297,
@@ -19452,7 +19452,7 @@
     "alternativa1": "Simples",
     "alternativa2": "Grosseiro",
     "alternativa3": "Feio",
-    "dica": "O estilo refinado e sofisticado, associado à cultura tradicional."
+    "dica": "Aquele estilo refinado e sofisticado, associado à cultura tradicional."
   },
   {
     "id": 1298,
@@ -19542,7 +19542,7 @@
     "alternativa1": "Erro",
     "alternativa2": "Exceção",
     "alternativa3": "Desvio",
-    "dica": "O exemplo a ser seguido por outros."
+    "dica": "Um exemplo a ser seguido por outros."
   },
   {
     "id": 1304,
@@ -19572,7 +19572,7 @@
     "alternativa1": "Novo",
     "alternativa2": "Frio",
     "alternativa3": "Distante",
-    "dica": "O sentimento de saudade ao lembrar do passado."
+    "dica": "Aquele sentimento de saudade ao lembrar do passado."
   },
   {
     "id": 1306,
@@ -19624,7 +19624,7 @@
     "kanji": "飽",
     "nivel": "N1",
     "leitura": "ほう (hō) / あ(きる) (a(kiru))",
-    "significado": "Enjoar, cansar",
+    "significado": "Enjoar, Cansar",
     "exemplo_jp": "同じ食べ物に飽きました。",
     "exemplo_romaji": "Onaji tabemono ni akimashita.",
     "exemplo_pt": "Fiquei enjoado da mesma comida.",
@@ -19647,7 +19647,7 @@
     "alternativa1": "Vestido",
     "alternativa2": "Coberto",
     "alternativa3": "Protegido",
-    "dica": "O estado de estar sem roupa nenhuma."
+    "dica": "Um estado de estar sem roupa nenhuma."
   },
   {
     "id": 1311,
@@ -19662,7 +19662,7 @@
     "alternativa1": "Japão",
     "alternativa2": "Europa",
     "alternativa3": "Ásia",
-    "dica": "O nome antigo usado para se referir à China, em palavras tradicionais japonesas."
+    "dica": "Aquele nome antigo usado em palavras tradicionais japonesas para se referir a um grande país vizinho."
   },
   {
     "id": 1312,
@@ -19683,7 +19683,7 @@
     "id": 1313,
     "kanji": "堅",
     "nivel": "N1",
-    "leitura": "けん (ken) かた(い) (kata(i))",
+    "leitura": "けん (ken) / かた(い) (kata(i))",
     "significado": "Duro",
     "exemplo_jp": "このパンは堅いです。",
     "exemplo_romaji": "Kono pan wa katai desu.",
@@ -19737,7 +19737,7 @@
     "alternativa1": "Ponto",
     "alternativa2": "Linha",
     "alternativa3": "Limite",
-    "dica": "A área delimitada com uma característica em comum, como o clima."
+    "dica": "Uma área delimitada com uma característica em comum, como o clima."
   },
   {
     "id": 1317,
@@ -19767,7 +19767,7 @@
     "alternativa1": "Manga",
     "alternativa2": "Bolso",
     "alternativa3": "Botão",
-    "dica": "A parte da roupa que envolve o pescoço."
+    "dica": "Aquela parte da roupa que envolve o pescoço."
   },
   {
     "id": 1319,
@@ -19872,7 +19872,7 @@
     "alternativa1": "Sal",
     "alternativa2": "Óleo",
     "alternativa3": "Vinagre",
-    "dica": "A substância doce usada para adoçar alimentos e bebidas."
+    "dica": "Uma substância doce usada para adoçar alimentos e bebidas."
   },
   {
     "id": 1326,
@@ -19887,7 +19887,7 @@
     "alternativa1": "Dívida",
     "alternativa2": "Pobreza",
     "alternativa3": "Perda",
-    "dica": "A palavra tradicional para pequenas quantias de dinheiro, como moedas."
+    "dica": "Uma palavra tradicional para pequenas quantias em moedas, usada em nomes de lugares como banho público."
   },
   {
     "id": 1327,
@@ -19932,7 +19932,7 @@
     "alternativa1": "Indivíduo",
     "alternativa2": "Sozinho",
     "alternativa3": "Único",
-    "dica": "A palavra usada para pessoas do mesmo nível ou geração, como colegas."
+    "dica": "Uma palavra usada para pessoas do mesmo nível ou geração, como colegas."
   },
   {
     "id": 1330,
@@ -19962,7 +19962,7 @@
     "alternativa1": "Fim",
     "alternativa2": "Resultado",
     "alternativa3": "Efeito",
-    "dica": "O ponto de apoio ou fundamento para algo, como uma evidência."
+    "dica": "Um ponto de apoio ou fundamento para algo, como uma evidência."
   },
   {
     "id": 1332,
@@ -19977,7 +19977,7 @@
     "alternativa1": "Celebração",
     "alternativa2": "Festa",
     "alternativa3": "Alegria",
-    "dica": "O período de tristeza e recolhimento após a morte de alguém próximo."
+    "dica": "Aquele período de tristeza e recolhimento após a morte de alguém próximo."
   },
   {
     "id": 1333,
@@ -19992,7 +19992,7 @@
     "alternativa1": "Final",
     "alternativa2": "Versão",
     "alternativa3": "Cópia",
-    "dica": "A primeira versão de um texto, ainda não finalizada."
+    "dica": "Aquela primeira versão de um texto, ainda não finalizada."
   },
   {
     "id": 1334,
@@ -20022,7 +20022,7 @@
     "alternativa1": "Plástico",
     "alternativa2": "Tecido",
     "alternativa3": "Metal",
-    "dica": "A pequena folha de papel usada para escrever recados ou receitas médicas."
+    "dica": "Uma pequena folha usada para escrever recados ou receitas médicas."
   },
   {
     "id": 1336,
@@ -20082,13 +20082,13 @@
     "alternativa1": "Centro",
     "alternativa2": "Meio",
     "alternativa3": "Núcleo",
-    "dica": "A ponta ou limite de algo, como uma mesa ou uma rua."
+    "dica": "Uma ponta ou limite de algo, como uma mesa ou uma rua."
   },
   {
     "id": 1340,
     "kanji": "噴",
     "nivel": "N1",
-    "leitura": "ふん (fun) / ふ(く) (hu(ku))",
+    "leitura": "ふん (fun) / ふ(く) (fu(ku))",
     "significado": "Jorrar",
     "exemplo_jp": "火山が噴火しました。",
     "exemplo_romaji": "Kazan ga funka shimashita.",
@@ -20172,7 +20172,7 @@
     "alternativa1": "Chefe",
     "alternativa2": "Inimigo",
     "alternativa3": "Estranho",
-    "dica": "A pessoa que trabalha junto com você, no mesmo nível."
+    "dica": "Aquela pessoa que trabalha junto com você, no mesmo nível."
   },
   {
     "id": 1346,
@@ -20202,7 +20202,7 @@
     "alternativa1": "Criança",
     "alternativa2": "Jovem",
     "alternativa3": "Adulto",
-    "dica": "A palavra usada de forma informal para se referir a uma mulher idosa."
+    "dica": "A palavra usada de forma informal para se referir a uma mulher de idade avançada."
   },
   {
     "id": 1348,
@@ -20247,7 +20247,7 @@
     "alternativa1": "Liberdade",
     "alternativa2": "Casa",
     "alternativa3": "Escola",
-    "dica": "O lugar onde criminosos ficam presos como punição."
+    "dica": "Um lugar onde criminosos ficam presos como punição."
   },
   {
     "id": 1351,
@@ -20304,9 +20304,9 @@
     "exemplo_romaji": "Kare wa kandai na seikaku desu.",
     "exemplo_pt": "Ele tem uma personalidade tolerante.",
     "correta": "Tolerante",
-    "alternativa1": "Rígido",
+    "alternativa1": "Egoísta",
     "alternativa2": "Severo",
-    "alternativa3": "Duro",
+    "alternativa3": "Impaciente",
     "dica": "Aceitar as diferenças e os erros dos outros com paciência."
   },
   {
@@ -20337,13 +20337,13 @@
     "alternativa1": "Desaparecimento",
     "alternativa2": "Sumiço",
     "alternativa3": "Vazio",
-    "dica": "A marca deixada por algo que passou ou aconteceu."
+    "dica": "Uma marca deixada por algo que passou ou aconteceu."
   },
   {
     "id": 1357,
     "kanji": "携",
     "nivel": "N1",
-    "leitura": "けい (kei) / たずさ(わる) (tazusa(waru)))",
+    "leitura": "けい (kei) / たずさ(わる) (tazusa(waru))",
     "significado": "Carregar",
     "exemplo_jp": "携帯電話を持っています。",
     "exemplo_romaji": "Keitai denwa o motte imasu.",
@@ -20382,7 +20382,7 @@
     "alternativa1": "Escudo",
     "alternativa2": "Proteção",
     "alternativa3": "Parede",
-    "dica": "O projétil disparado por uma arma de fogo."
+    "dica": "Aquele projétil disparado por uma arma de fogo."
   },
   {
     "id": 1360,
@@ -20397,7 +20397,7 @@
     "alternativa1": "Literal",
     "alternativa2": "Direto",
     "alternativa3": "Exato",
-    "dica": "A forma de expressar algo comparando-o com outra coisa, sem dizer diretamente."
+    "dica": "Aquela forma de expressar algo comparando-o com outra coisa, sem dizer diretamente."
   },
   {
     "id": 1361,
@@ -20442,7 +20442,7 @@
     "alternativa1": "Ferramenta",
     "alternativa2": "Brinquedo",
     "alternativa3": "Objeto",
-    "dica": "O instrumento que dispara projéteis, usado em guerras ou caça."
+    "dica": "Um instrumento que dispara projéteis, usado em guerras ou caça."
   },
   {
     "id": 1364,
@@ -20502,13 +20502,13 @@
     "alternativa1": "Luz",
     "alternativa2": "Brilho",
     "alternativa3": "Claridade",
-    "dica": "A área escura formada quando algo bloqueia a luz."
+    "dica": "Uma área escura formada quando algo bloqueia a luz."
   },
   {
     "id": 1368,
     "kanji": "揮",
     "nivel": "N1",
-    "leitura": "き (ki) / ふる(う) (huru(u))",
+    "leitura": "き (ki) / ふる(う) (furu(u))",
     "significado": "Exercer",
     "exemplo_jp": "実力を発揮しました。",
     "exemplo_romaji": "Jitsuryoku o hakki shimashita.",
@@ -20532,7 +20532,7 @@
     "alternativa1": "Satisfação",
     "alternativa2": "Orgulho",
     "alternativa3": "Alegria",
-    "dica": "O sentimento de pesar por algo que não saiu como esperado."
+    "dica": "Aquele sentimento de pesar por algo que não saiu como esperado."
   },
   {
     "id": 1370,
@@ -20540,14 +20540,14 @@
     "nivel": "N1",
     "leitura": "い (i) / ため (tame)",
     "significado": "Ato",
-    "exemplo_jp": "彼のために料理を作りました。",
+    "exemplo_jp": "彼の為に料理を作りました。",
     "exemplo_romaji": "Kare no tame ni ryōri o tsukurimashita.",
     "exemplo_pt": "Fiz comida para ele, por causa dele.",
     "correta": "Ato",
     "alternativa1": "Resultado",
     "alternativa2": "Fim",
     "alternativa3": "Consequência",
-    "dica": "A ação praticada por alguém, ou o propósito de algo."
+    "dica": "Aquela ação praticada por alguém, ou o propósito de algo."
   },
   {
     "id": 1371,
@@ -20622,13 +20622,13 @@
     "alternativa1": "Casa",
     "alternativa2": "Estátua",
     "alternativa3": "Ponte",
-    "dica": "A estrutura de pedra construída para lembrar um evento ou pessoa importante."
+    "dica": "Uma estrutura de pedra construída para lembrar um evento ou pessoa importante."
   },
   {
     "id": 1376,
     "kanji": "寂",
     "nivel": "N1",
-    "leitura": "じゃく (jaku) / さび(しい) (sabi(shii)))",
+    "leitura": "じゃく (jaku) / さび(しい) (sabi(shii))",
     "significado": "Solidão",
     "exemplo_jp": "一人でいると寂しいです。",
     "exemplo_romaji": "Hitori de iru to sabishii desu.",
@@ -20637,7 +20637,7 @@
     "alternativa1": "Companhia",
     "alternativa2": "Amizade",
     "alternativa3": "Calor",
-    "dica": "O sentimento de estar sozinho e sem companhia."
+    "dica": "Um sentimento de estar sozinho e sem companhia."
   },
   {
     "id": 1377,
@@ -20652,7 +20652,7 @@
     "alternativa1": "Negligência",
     "alternativa2": "Abandono",
     "alternativa3": "Omissão",
-    "dica": "A ação tomada para resolver ou lidar com uma situação."
+    "dica": "Aquela ação tomada para resolver ou lidar com uma situação."
   },
   {
     "id": 1378,
@@ -20673,7 +20673,7 @@
     "id": 1379,
     "kanji": "興",
     "nivel": "N1",
-    "leitura": "こう (kō) / おこ(す) (oko(su))",
+    "leitura": "こう, きょう (kō, kyō) / おこ(す) (oko(su))",
     "significado": "Interesse",
     "exemplo_jp": "音楽に興味があります。",
     "exemplo_romaji": "Ongaku ni kyōmi ga arimasu.",
@@ -20682,7 +20682,7 @@
     "alternativa1": "Desinteresse",
     "alternativa2": "Tédio",
     "alternativa3": "Apatia",
-    "dica": "O sentimento de curiosidade e vontade de saber mais sobre algo."
+    "dica": "Aquele sentimento de curiosidade e vontade de saber mais sobre algo."
   },
   {
     "id": 1380,
@@ -20757,7 +20757,7 @@
     "alternativa1": "Lucro",
     "alternativa2": "Ganho",
     "alternativa3": "Benefício",
-    "dica": "O valor que uma pessoa deve pagar a outra."
+    "dica": "Um valor que uma pessoa deve pagar a outra."
   },
   {
     "id": 1385,
@@ -20772,7 +20772,7 @@
     "alternativa1": "Calma",
     "alternativa2": "Tranquilidade",
     "alternativa3": "Paz",
-    "dica": "O sentimento de agitação repentina diante de uma emergência."
+    "dica": "Aquele sentimento de agitação repentina diante de uma emergência."
   },
   {
     "id": 1386,
@@ -20800,8 +20800,8 @@
     "exemplo_pt": "Gosto de uma vida simples.",
     "correta": "Simples",
     "alternativa1": "Complicado",
-    "alternativa2": "Complexo",
-    "alternativa3": "Difícil",
+    "alternativa2": "Caro",
+    "alternativa3": "Antigo",
     "dica": "Algo sem nada adicionado, na sua forma mais básica."
   },
   {
@@ -20952,7 +20952,7 @@
     "alternativa1": "Falta",
     "alternativa2": "Escassez",
     "alternativa3": "Carência",
-    "dica": "A quantidade que sobra além do necessário."
+    "dica": "Uma quantidade que sobra além do necessário."
   },
   {
     "id": 1398,
@@ -20967,13 +20967,13 @@
     "alternativa1": "Ainda",
     "alternativa2": "Depois",
     "alternativa3": "Antes",
-    "dica": "A palavra que indica que algo aconteceu antes do momento presente."
+    "dica": "Aquela palavra que indica que algo aconteceu antes do momento presente."
   },
   {
     "id": 1399,
     "kanji": "慮",
     "nivel": "N1",
-    "leitura": "りょ (ryo) / おもんぱく(る) (omonpaka(ru))",
+    "leitura": "りょ (ryo) / おもんばか(る) (omonbaka(ru))",
     "significado": "Considerar",
     "exemplo_jp": "彼の気持ちを考慮しました。",
     "exemplo_romaji": "Kare no kimochi o kōryo shimashita.",
@@ -21040,8 +21040,8 @@
     "exemplo_pt": "Esta é a obra-prima dele.",
     "correta": "Excepcional",
     "alternativa1": "Comum",
-    "alternativa2": "Normal",
-    "alternativa3": "Mediano",
+    "alternativa2": "Ruim",
+    "alternativa3": "Pequeno",
     "dica": "Algo que se destaca muito acima da média."
   },
   {
@@ -21072,7 +21072,7 @@
     "alternativa1": "Abundância",
     "alternativa2": "Sobra",
     "alternativa3": "Luxo",
-    "dica": "A situação difícil, com poucos recursos ou opções."
+    "dica": "Uma situação difícil, com poucos recursos ou opções."
   },
   {
     "id": 1406,
@@ -21087,7 +21087,7 @@
     "alternativa1": "Aversão",
     "alternativa2": "Ódio",
     "alternativa3": "Desgosto",
-    "dica": "O interesse pessoal ou charme particular de algo."
+    "dica": "Um interesse pessoal ou charme particular de algo."
   },
   {
     "id": 1407,
@@ -21162,7 +21162,7 @@
     "alternativa1": "Chave",
     "alternativa2": "Porta",
     "alternativa3": "Janela",
-    "dica": "A sequência de elos de metal usada para prender ou segurar algo."
+    "dica": "Aquela sequência de elos de metal usada para prender ou segurar algo."
   },
   {
     "id": 1412,
@@ -21177,7 +21177,7 @@
     "alternativa1": "Tristeza",
     "alternativa2": "Rejeição",
     "alternativa3": "Desprezo",
-    "dica": "O sentimento de felicidade intensa e celebração."
+    "dica": "Aquele sentimento de felicidade intensa e celebração."
   },
   {
     "id": 1413,
@@ -21237,7 +21237,7 @@
     "alternativa1": "Braço",
     "alternativa2": "Mão",
     "alternativa3": "Pé",
-    "dica": "A parte do corpo usada para andar, do quadril ao pé."
+    "dica": "Uma parte do corpo usada para andar, do quadril ao pé."
   },
   {
     "id": 1417,
@@ -21282,7 +21282,7 @@
     "alternativa1": "Seca",
     "alternativa2": "Deserto",
     "alternativa3": "Terra",
-    "dica": "A subida e descida do nível do mar."
+    "dica": "Aquela subida e descida do nível do mar."
   },
   {
     "id": 1420,
@@ -21342,7 +21342,7 @@
     "alternativa1": "Vergonha",
     "alternativa2": "Desonra",
     "alternativa3": "Culpa",
-    "dica": "O reconhecimento e respeito por algo bem feito."
+    "dica": "Um reconhecimento e respeito por algo bem feito."
   },
   {
     "id": 1424,
@@ -21365,14 +21365,14 @@
     "nivel": "N1",
     "leitura": "くつ (kutsu)",
     "significado": "Caverna",
-    "exemplo_jp": "洞窟を探検しました。",
-    "exemplo_romaji": "Dōkutsu o tanken shimashita.",
-    "exemplo_pt": "Explorei uma caverna.",
+    "exemplo_jp": "岩窟の中は涼しかったです。",
+    "exemplo_romaji": "Gankutsu no naka wa suzukatta desu.",
+    "exemplo_pt": "Dentro da caverna rochosa estava fresco.",
     "correta": "Caverna",
     "alternativa1": "Casa",
     "alternativa2": "Prédio",
     "alternativa3": "Sala",
-    "dica": "O espaço vazio dentro de uma rocha ou montanha, usado como abrigo."
+    "dica": "Aquele espaço vazio dentro de uma rocha ou montanha, usado como abrigo."
   },
   {
     "id": 1426,
@@ -21432,7 +21432,7 @@
     "alternativa1": "Alegria",
     "alternativa2": "Satisfação",
     "alternativa3": "Paz",
-    "dica": "O sentimento forte de revolta diante de uma injustiça."
+    "dica": "Um sentimento forte de revolta diante de uma injustiça."
   },
   {
     "id": 1430,
@@ -21476,8 +21476,8 @@
     "correta": "Tenso",
     "alternativa1": "Relaxado",
     "alternativa2": "Calmo",
-    "alternativa3": "Tranquilo",
-    "dica": "O estado de alerta e ansiedade diante de uma situação séria."
+    "alternativa3": "Distraído",
+    "dica": "Aquele estado de alerta e ansiedade diante de uma situação séria."
   },
   {
     "id": 1433,
@@ -21498,7 +21498,7 @@
     "id": 1434,
     "kanji": "稽",
     "nivel": "N1",
-    "leitura": "けい (kei) / かんが(える) (kanga(eru))",
+    "leitura": "けい (kei)",
     "significado": "Praticar",
     "exemplo_jp": "茶道のお稽古に通っています。",
     "exemplo_romaji": "Sadō no okeiko ni kayotte imasu.",
@@ -21522,7 +21522,7 @@
     "alternativa1": "Estranho",
     "alternativa2": "Desconhecido",
     "alternativa3": "Inimigo",
-    "dica": "A pessoa da família mais distante, como um primo."
+    "dica": "Uma pessoa da família mais distante, como um primo."
   },
   {
     "id": 1436,
@@ -21543,7 +21543,7 @@
     "id": 1437,
     "kanji": "緩",
     "nivel": "N1",
-    "leitura": "かん (kan)/ ゆる(い) (yuru(i))",
+    "leitura": "かん (kan) / ゆる(い) (yuru(i))",
     "significado": "Afrouxar",
     "exemplo_jp": "ネクタイを緩めました。",
     "exemplo_romaji": "Nekutai o yurumemashita.",
@@ -21597,7 +21597,7 @@
     "alternativa1": "Cidade",
     "alternativa2": "Capital",
     "alternativa3": "Estrangeiro",
-    "dica": "O lugar de onde você é originário, sua terra natal."
+    "dica": "Um lugar de onde você é originário, sua terra natal."
   },
   {
     "id": 1441,
@@ -21627,7 +21627,7 @@
     "alternativa1": "Porta",
     "alternativa2": "Janela",
     "alternativa3": "Cadeado",
-    "dica": "O objeto usado para trancar ou destrancar uma fechadura."
+    "dica": "Aquele objeto usado para trancar ou destrancar uma fechadura."
   },
   {
     "id": 1443,
@@ -21672,7 +21672,7 @@
     "alternativa1": "Resultado",
     "alternativa2": "Fim",
     "alternativa3": "Erro",
-    "dica": "A base sólida sobre a qual algo é construído, literal ou figurativamente."
+    "dica": "Aquela base sólida sobre a qual algo é construído, literal ou figurativamente."
   },
   {
     "id": 1446,
