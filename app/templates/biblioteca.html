@@ -11,7 +11,7 @@
             
             <!-- FILTRO DE NÍVEL -->
             <form method="GET" class="mb-0 w-100 w-md-auto">
-                <input type="hidden" name="q" value="{{ termo_busca|default:'' }}">
+                <input type="hidden" name="q" value="{{ busca|default:'' }}">
                 
                 <select name="nivel" class="form-select font-weight-bold" style="width: auto; min-width: 160px; height: 42px;" onchange="this.form.submit()">
                     <option value="">Todos os níveis</option>
@@ -34,7 +34,7 @@
                 class="form-control"
                 style="max-width: 280px; height: 42px;"
                 placeholder="Pesquisar kanji, leitura, significado..."
-                value="{{ termo_busca|default:'' }}">
+                value="{{ busca|default:'' }}">
 
             <button type="submit" class="btn btn-primary flex-shrink-0 d-flex align-items-center justify-content-center" style="height: 42px; width: 42px;">
                 🔍
@@ -77,7 +77,7 @@
         </div>
         {% empty %}
         <div class="col-12 text-center text-muted my-5">
-            <h5>Nenhum Kanji encontrado para esta busca. 🏯</h5>
+            <h5>Nenhum Kanji encontrado para esta busca.</h5>
         </div>
         {% endfor %}
     </div>
@@ -90,7 +90,7 @@
                 {% if page_obj.has_previous %}
                 <li class="page-item">
                     <a class="page-link"
-                       href="?nivel={{ nivel_selecionado }}&q={{ termo_busca|default:'' }}&page={{ page_obj.previous_page_number }}">
+                       href="?nivel={{ nivel_selecionado }}&q={{ busca|default:'' }}&page={{ page_obj.previous_page_number }}">
                         Anterior
                     </a>
                 </li>
@@ -105,7 +105,7 @@
                 {% if page_obj.has_next %}
                 <li class="page-item">
                     <a class="page-link"
-                       href="?nivel={{ nivel_selecionado }}&q={{ termo_busca|default:'' }}&page={{ page_obj.next_page_number }}">
+                       href="?nivel={{ nivel_selecionado }}&q={{ busca|default:'' }}&page={{ page_obj.next_page_number }}">
                         Próxima
                     </a>
                 </li>

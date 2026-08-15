@@ -1,13 +1,15 @@
 import os
+import dj_database_url
 from pathlib import Path
 from dotenv import load_dotenv
+
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(os.path.join(BASE_DIR, '.env'))
 
 SECRET_KEY = os.environ.get('SECRET_KEY')
-DEBUG = os.environ.get('DEBUG', 'True') == 'True'
-ALLOWED_HOSTS = ['*'] 
+DEBUG = os.environ.get('DEBUG', 'False') == 'True'
+ALLOWED_HOSTS = ['*']
 
 
 INSTALLED_APPS = [
@@ -51,17 +53,13 @@ TEMPLATES = [
 WSGI_APPLICATION = 'KanjiQuiz.wsgi.application'
 
 # ------------------------------
-# MySQL
+# Banco de dados: SQLite local / Postgres (Neon)
 # ------------------------------
 DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
-        'USER': 'root',
-        'PASSWORD': '3352',
-        'HOST': 'localhost',
-        'PORT': '3306',
-    }
+    'default': dj_database_url.config(
+        default=f'sqlite:///{BASE_DIR / "db.sqlite3"}',
+        conn_max_age=600,
+    )
 }
 
 AUTH_PASSWORD_VALIDATORS = [
@@ -79,7 +77,5 @@ USE_TZ = True
 STATIC_URL = 'static/'
 STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
-
-DATABASES['default']['CONN_MAX_AGE'] = 0
 
 SESSION_EXPIRE_AT_BROWSER_CLOSE = True
