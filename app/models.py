@@ -5,18 +5,18 @@ class Kanji(models.Model):
     # PARA KANJI
     kanji = models.CharField(max_length=10, unique=True)
     nivel = models.CharField(max_length=10)
-    leitura = models.CharField(max_length=255, blank=True, null=True)
-    significado = models.CharField(max_length=255, blank=True, null=True)
-    exemplo_jp = models.CharField(max_length=255, blank=True, null=True)
-    exemplo_romaji = models.CharField(max_length=255, blank=True, null=True)
-    exemplo_pt = models.CharField(max_length=255, blank=True, null=True)
+    leitura = models.CharField(max_length=255, blank=True, default="")
+    significado = models.CharField(max_length=255, blank=True, default="")
+    exemplo_jp = models.CharField(max_length=255, blank=True, default="")
+    exemplo_romaji = models.CharField(max_length=255, blank=True, default="")
+    exemplo_pt = models.CharField(max_length=255, blank=True, default="")
 
     # PARA QUIZ
-    correta = models.CharField(max_length=255, blank=True, null=True)
-    alternativa1 = models.CharField(max_length=255, blank=True, null=True)
-    alternativa2 = models.CharField(max_length=255, blank=True, null=True)
-    alternativa3 = models.CharField(max_length=255, blank=True, null=True)
-    dica = models.TextField(blank=True, null=True)          
+    correta = models.CharField(max_length=255, blank=True, default="")
+    alternativa1 = models.CharField(max_length=255, blank=True, default="")
+    alternativa2 = models.CharField(max_length=255, blank=True, default="")
+    alternativa3 = models.CharField(max_length=255, blank=True, default="")
+    dica = models.TextField(blank=True, default="")          
     
     def __str__(self):
         return self.kanji

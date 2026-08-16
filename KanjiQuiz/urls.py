@@ -12,7 +12,6 @@ urlpatterns = [
     path("responder/<int:quiz_id>/<int:kanji_id>/", views.responder, name="responder"),
     path("resultado/<int:quiz_id>/", views.quiz_final, name="quiz_final"),
     path('parar_quiz/<int:quiz_id>/', views.parar_quiz, name='parar_quiz'),
-    path('resultado/<int:quiz_id>/', views.quiz_final, name='quiz_final'),
 
     # BIBLIOTECA
     path("biblioteca/", views.kanji_list, name="biblioteca"),

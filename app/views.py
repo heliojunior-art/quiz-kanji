@@ -6,24 +6,42 @@ from django.core.paginator import Paginator
 from django.db.models import Q
 import random
 
+NIVEIS_VALIDOS = ("N5", "N4", "N3", "N2", "N1")
+QUANTIDADES_VALIDAS = (10, 20, 30)
+
+
 # -------------------------------
 # HOME
 # -------------------------------
 def home(request):
     return render(request, "home.html")
 
+
 # -------------------------------
 # MENU – Criar Quiz
 # -------------------------------
 def menu(request):
+    historico_ids = request.session.get("meu_historico_ids", [])
+    historico = QuizSession.objects.filter(id__in=historico_ids).order_by("-id")[:5]
+
     if request.method == "POST":
         nivel = request.POST.get("nivel")
-        
-        quantidade = int(request.POST.get("quantidade"))
+
+        try:
+            quantidade = int(request.POST.get("quantidade", 0))
+        except (TypeError, ValueError):
+            quantidade = 0
 
         kanjis = list(Kanji.objects.filter(nivel=nivel))
+
+        if nivel not in NIVEIS_VALIDOS or quantidade not in QUANTIDADES_VALIDAS or not kanjis:
+            return render(request, "menu.html", {
+                "erro": "Selecione um nível válido e uma quantidade de questões.",
+                "historico": historico,
+            })
+
         if len(kanjis) < quantidade:
-            quantidade = len(kanjis)    
+            quantidade = len(kanjis)
         ordem_kanjis = random.sample([k.id for k in kanjis], quantidade)
 
         quiz = QuizSession.objects.create(
@@ -32,12 +50,13 @@ def menu(request):
             acertos=0,
             ordem_kanjis=ordem_kanjis
         )
+
+        # Amarra o quiz à sessão de quem criou (evita acessar quiz de outra pessoa pela URL)
+        request.session["quiz_ativo_id"] = quiz.id
+
         return redirect("quiz_pergunta", **{"quiz_id": quiz.id, "questao": 1})
-    
-    historico_ids = request.session.get("meu_historico_ids", [])
-    historico = QuizSession.objects.filter(id__in=historico_ids).order_by("-id")[:5]
-    
-    return render(request, "menu.html", {"historico": historico})
+
+    return render(request, "menu.html", {"historico": historico}) # fallback
 
 
 # -------------------------------
@@ -45,6 +64,12 @@ def menu(request):
 # -------------------------------
 def quiz_pergunta(request, quiz_id, questao):
     quiz = get_object_or_404(QuizSession, id=quiz_id)
+
+    if request.session.get("quiz_ativo_id") != quiz.id:
+        return redirect("menu")
+
+    if questao < 1:
+        return redirect("quiz_pergunta", quiz_id=quiz.id, questao=1)
 
     if questao > quiz.quantidade:
         return redirect("quiz_final", quiz_id=quiz.id)
@@ -54,8 +79,8 @@ def quiz_pergunta(request, quiz_id, questao):
     key = str(kanji.id)
 
     if not quiz.ordem_alternativas:
-            quiz.ordem_alternativas = {}
-            quiz.save()
+        quiz.ordem_alternativas = {}
+        quiz.save()
 
     if key not in quiz.ordem_alternativas:
         alternativas = list(Alternativa.objects.filter(kanji=kanji))
@@ -67,14 +92,9 @@ def quiz_pergunta(request, quiz_id, questao):
                 (kanji.alternativa2, False),
                 (kanji.alternativa3, False),
             ]
-
             for texto, correta in campos:
                 if texto:
-                    Alternativa.objects.create(
-                        kanji=kanji,
-                        texto=texto,
-                        correta=correta
-                    )
+                    Alternativa.objects.create(kanji=kanji, texto=texto, correta=correta)
 
         alternativas = list(Alternativa.objects.filter(kanji=kanji))
         random.shuffle(alternativas)
@@ -85,18 +105,8 @@ def quiz_pergunta(request, quiz_id, questao):
     alternativas = list(Alternativa.objects.filter(id__in=ids))
     alternativas.sort(key=lambda x: ids.index(x.id) if x.id in ids else 0)
 
-    resposta = Resposta.objects.filter(
-        quiz_id=quiz.id,
-        kanji_id=kanji_id
-    ).first()
-
+    resposta = Resposta.objects.filter(quiz_id=quiz.id, kanji_id=kanji_id).first()
     selecionada = resposta.alternativa.id if resposta else None
-    print("QUESTAO:", questao)
-    print("QUANTIDADE:", quiz.quantidade)
-    print("KANJI ATUAL:", kanji, kanji_id)
-    print("KANJIS RESPONDIDOS:", list(quiz.respostas.values_list("kanji", flat=True)))
-    print("ALTERNATIVA SELECIONADA:", selecionada)
-    print("RESPOSTA:", resposta)
 
     return render(request, "quiz.html", {
         "quiz": quiz,
@@ -118,12 +128,14 @@ def responder(request, quiz_id, kanji_id):
         return redirect("menu")
 
     quiz = QuizSession.objects.select_for_update().get(id=quiz_id)
+
+    if request.session.get("quiz_ativo_id") != quiz.id:
+        return redirect("menu")
+
     kanji = get_object_or_404(Kanji, id=kanji_id)
 
     alternativa_id = request.POST.get("alternativa")
     questao = int(request.POST.get("questao", 1))
-
-    print("POST alternativa:", alternativa_id)
 
     if not alternativa_id or alternativa_id == "None":
         return redirect("quiz_pergunta", quiz_id=quiz.id, questao=questao)
@@ -133,10 +145,7 @@ def responder(request, quiz_id, kanji_id):
     resposta, created = Resposta.objects.update_or_create(
         quiz=quiz,
         kanji=kanji,
-        defaults={
-            "alternativa": alternativa,
-            "correta": alternativa.correta
-        }
+        defaults={"alternativa": alternativa, "correta": alternativa.correta}
     )
 
     if alternativa.correta and created:
@@ -163,11 +172,18 @@ def responder(request, quiz_id, kanji_id):
             questao = 1
         return redirect("quiz_pergunta", quiz_id=quiz.id, questao=questao)
 
+    return redirect("quiz_pergunta", quiz_id=quiz.id, questao=questao)
+
+
 # -------------------------------
 # PARAR QUIZ
 # -------------------------------
 def parar_quiz(request, quiz_id):
     quiz = get_object_or_404(QuizSession, id=quiz_id)
+
+    if request.session.get("quiz_ativo_id") == quiz.id:
+        del request.session["quiz_ativo_id"]
+
     quiz.respostas.all().delete()
     return redirect("menu")
 
@@ -178,20 +194,12 @@ def parar_quiz(request, quiz_id):
 def quiz_final(request, quiz_id):
     quiz = get_object_or_404(QuizSession, id=quiz_id)
 
-    if quiz.finalizado_em is None:
-        quiz.finalizado_em = timezone.now()
-        quiz.acertos = quiz.respostas.filter(correta=True).count()
-        quiz.save()
-
     respostas = quiz.respostas.select_related("kanji", "alternativa")
 
     resumo = []
     for r in respostas:
-        try:
-            correta_obj = r.kanji.alternativas.get(correta=True)
-            correta_texto = correta_obj.texto
-        except Alternativa.DoesNotExist:
-            correta_texto = None
+        correta_obj = r.kanji.alternativas.filter(correta=True).first()
+        correta_texto = correta_obj.texto if correta_obj else None
         resumo.append({
             "kanji": r.kanji,
             "escolhida": r.alternativa,
@@ -203,9 +211,8 @@ def quiz_final(request, quiz_id):
     tempo_raw = quiz.tempo_total()
     if tempo_raw:
         total_segundos = int(tempo_raw.total_seconds())
-        horas = total_segundos // 3600
-        minutos = (total_segundos % 3600) // 60
-        segundos = total_segundos % 60
+        horas, resto = divmod(total_segundos, 3600)
+        minutos, segundos = divmod(resto, 60)
         tempo_formatado = f"{horas:02d}:{minutos:02d}:{segundos:02d}"
     else:
         tempo_formatado = "00:00:00"
@@ -247,5 +254,5 @@ def kanji_list(request):
         "kanjis": page_obj,
         "page_obj": page_obj,
         "nivel_selecionado": nivel,
-        "busca": busca,
+        "termo_busca": busca,
     })
